@@ -1,82 +1,103 @@
 // ===================================================================
-// DICCIONARIO BILINGÜE COMPLETO (ESPAÑOL / INGLÉS)
+// DICCIONARIO BILINGÜE COMPLETO (ESPAÑOL / INGLÉS) - FRAMEWORK WEB SDR
 // Terranova Global Solutions
-// Where Law, Strategy & Global Vision Converge
 // ===================================================================
 
 const translations = {
   es: {
-    meta_title: "Terranova Global Solutions | Where Law, Strategy & Global Vision Converge",
+    meta_title: "Terranova Global Solutions | Auditorías ISO 14001:2026, Compliance y ESG",
     nav_home: "Inicio",
-    nav_solutions: "Soluciones Activas",
+    nav_cases: "Casos de Éxito",
+    nav_solutions: "Soluciones",
     nav_practice: "Áreas de Práctica",
     nav_credentials: "Credenciales",
     nav_faq: "FAQ",
     nav_contact: "Contacto",
-    btn_book_consultation: "Agendar Consulta ➔",
-    hero_badge: "Ecosistema Terranova · Where Law, Strategy & Global Vision Converge",
-    hero_title: 'Seguridad Jurídica, Cumplimiento Normativo y <span class="gradient-text">Sostenibilidad Estratégica</span> para Mercados Globales',
-    hero_subtitle: "En Terranova Global Solutions blindamos tus operaciones corporativas e industriales con auditorías ambientales ISO 14001:2026/HSEQ, gobernanza contractual y plataformas tecnológicas de impacto. Where Law, Strategy & Global Vision Converge.",
-    btn_explore_solutions: "Explorar Soluciones Activas ➔",
-    btn_custom_consulting: "Servicios de Consultoría a Medida",
-    sec_solutions_tag: "Ecosistema Tecnológico Terranova",
-    sec_solutions_title: "Plataformas y Soluciones Activas",
-    sec_solutions_desc: "Soluciones tecnológicas activas desarrolladas e impulsadas por el ecosistema Terranova para acelerar la sostenibilidad y la gobernanza corporativa.",
-    vverde_badge: "Solución Activa · Ecosistema Terranova",
+    btn_primary_cta: "Solicitar Pre-evaluación de Cumplimiento ➔",
+    hero_badge: "Auditorías Ambientales & Blindaje Legal Corporativo",
+    hero_title: 'Evita Sanciones y Aprueba tu Auditoría <span class="gradient-text">ISO 14001:2026 y ESG</span>',
+    hero_subtitle: "Asesoramos a empresas medianas e industriales en cierre de brechas legales, preparación técnica para financiamiento y blindaje contractual transfronterizo.",
+    sec_cases_tag: "Resultados Comprobados",
+    sec_cases_title: "Casos de Aplicación en Sectores Regulados",
+    sec_cases_desc: "Intervenciones estratégicas directas con impacto verificable en mitigación de sanciones, licencias operativas y blindaje legal.",
+    case1_badge: "Sector Minero / Industrial",
+    case1_title: "Adecuación Preventiva a ISO 14001:2026",
+    case1_problem: "Riesgo inminente de paralización operativa y sanciones por desactualización de matrices de cumplimiento ambiental e hídrico.",
+    case1_action: "Auditoría de brechas normativas, integración de riesgos climáticos (cláusula 6.3) y protocolo técnico de mitigación.",
+    case1_result: "<strong>Cero multas impuestas</strong>, 100% de conformidad en la auditoría externa y continuidad operativa sin interrupciones.",
+    case2_badge: "Sector Forestal / Manufactura",
+    case2_title: "Subsanación de Expedientes de Exportación",
+    case2_problem: "Retención aduanera de cargamentos internacionales por observaciones en expedientes de debida diligencia de sostenibilidad.",
+    case2_action: "Pre-evaluación técnica acelerada, estructuración del dossier probatorio y representación jurídica regulatoria ante la autoridad.",
+    case2_result: "<strong>Desbloqueo de cargamentos en 15 días hábiles</strong> y habilitación permanente para exportación transfronteriza.",
+    case3_badge: "Gobernanza Corporativa",
+    case3_title: "Blindaje Contractual bajo Estándar CCMP",
+    case3_problem: "Exposición a litigios transfronterizos multimillonarios por cláusulas ambiguas en suministros industriales transfronterizos.",
+    case3_action: "Reestructuración de contratos estratégicos, reasignación de riesgos ambientales y protocolos de resolución de disputas.",
+    case3_result: "<strong>Eliminación del 85% de pasivos contingentes</strong> y protección patrimonial comercial efectiva.",
+    label_problem: "Problema",
+    label_action: "Intervención",
+    label_result: "Resultado",
+    cases_cta_title: "¿Su empresa enfrenta una inspección o auditoría inminente?",
+    cases_cta_desc: "Evaluamos su situación regulatoria y estructuramos su plan de adecuación técnica en menos de 24 horas.",
+    sec_solutions_tag: "Diagnóstico y Trazabilidad",
+    sec_solutions_title: "Herramientas Técnicas de Pre-evaluación",
+    sec_solutions_desc: "Diagnóstico de brechas normativas y preparación de expedientes técnicos para auditorías externas y financiamiento.",
+    vverde_badge: "Pre-evaluación Regulatoria",
     vverde_title: "Visado de Impacto Verde",
-    vverde_desc: "Plataforma tecnológica desarrollada por Terranova Global Solutions para la pre-evaluación de elegibilidad, diagnóstico de brechas de sostenibilidad y estructuración de expedientes técnicos para proyectos y operaciones corporativas.",
-    vverde_feat1: "✔ Evaluación objetiva de criterios y parámetros verdes.",
-    vverde_feat2: "✔ Respaldo documental para exigencias regulatorias y normativas.",
-    vverde_feat3: "✔ Agilización en la preparación de expedientes para auditorías y segundas opiniones (SPO).",
+    vverde_desc: "Diagnóstico técnico de brechas ambientales para medir criterios de elegibilidad y estructurar expedientes técnicos listos para auditorías.",
+    vverde_feat1: "✔ Medición de parámetros de impacto ambiental.",
+    vverde_feat2: "✔ Sustento técnico para requerimientos regulatorios exigentes.",
+    vverde_feat3: "✔ Preparación acelerada de expedientes para auditorías y segundas opiniones (SPO).",
     vverde_btn: "Acceder a Visado Verde ➔",
-    esg_badge: "Plataforma Activa · Desarrollada por Terranova",
+    esg_badge: "Diagnóstico y Reporte ESG",
     esg_title: "Pasaporte de Sostenibilidad ESG",
-    esg_desc: "Herramienta integral de diagnóstico, medición, reporte y trazabilidad desarrollada por el ecosistema Terranova bajo estándares ESG e internacionales.",
+    esg_desc: "Cálculo y reporte de indicadores ESG normalizados conforme a directivas internacionales para facilitar inversión y cumplimiento corporativo.",
     esg_feat1: "✔ Diagnóstico y cálculo de indicadores ESG normalizados.",
-    esg_feat2: "✔ Informes estructurados listos para auditorías e inversores globales.",
-    esg_feat3: "✔ Planes escalables adaptados al tamaño y sector de tu empresa.",
+    esg_feat2: "✔ Informes técnicos listos para auditorías y comités de inversión.",
+    esg_feat3: "✔ Planes escalables por tamaño de operación y sector industrial.",
     esg_btn: "Ver Planes y Precios ➔",
     compliance_notice: '<span class="compliance-icon">⚖️</span><p><strong>Aviso de Alcance Normativo:</strong> Evaluación preliminar autodeclarada con fines orientativos y de preparación. No sustituye una auditoría ni una certificación emitida por un organismo evaluador de la conformidad acreditado bajo ISO/IEC 17029.</p>',
-    sec_practice_tag: "Asesoría de Alto Nivel",
+    sec_practice_tag: "Asesoría Técnica y Legal",
     sec_practice_title: "Áreas de Consultoría Estratégica",
-    sec_practice_desc: "Acompañamiento técnico, jurídico y operativo integral para empresas con operaciones transfronterizas e industrias reguladas.",
+    sec_practice_desc: "Acompañamiento técnico, jurídico y operativo para empresas con operaciones transfronterizas e industrias reguladas.",
     pra_card1_title: "Derecho y Gestión Ambiental",
-    pra_card1_desc: "Ecoauditorías de adecuación, permisología integral, diseño y acompañamiento en transición e implementación de <strong>ISO 14001:2026</strong> (incorporando planificación de cambios bajo la cláusula 6.3, gestión de biodiversidad, riesgos climáticos y trazabilidad digital).",
+    pra_card1_desc: "Ecoauditorías de adecuación, permisología y acompañamiento en transición a ISO 14001:2026 bajo cláusula 6.3, riesgos climáticos y biodiversidad.",
     pra_card2_title: "Compliance Corporativo & Integridad",
-    pra_card2_desc: "Mitigación de riesgos sancionatorios, implementación de protocolos éticos y anticorrupción, debida diligencia de contrapartes y blindaje transfronterizo.",
+    pra_card2_desc: "Mitigación de riesgos sancionatorios, protocolos éticos, debida diligencia de contrapartes y blindaje transfronterizo.",
     pra_card3_title: "Gestión Contractual y Comercio Global",
-    pra_card3_desc: "Negociación y administración de contratos estratégicos bajo estándar <strong>CCMP</strong>, optimización de logística internacional y gobernanza societaria.",
-    sec_cred_tag: "Liderazgo Ejecutivo & Autoridad",
-    sec_cred_title: "Dirección y Liderazgo Multidisciplinar",
-    sec_cred_desc: "Bajo el liderazgo de Tatiana Lovric como Socia Directora y Lead Counsel, Terranova Global Solutions combina el rigor del Derecho Corporativo con auditorías ambientales ISO 14001:2026/HSEQ y visión estratégica de negocios, respaldada por más de 18 años de liderazgo ejecutivo internacional con 100% de conformidad en auditorías.",
+    pra_card3_desc: "Negociación y administración de contratos bajo estándar CCMP, optimización logística internacional y gobernanza societaria.",
+    sec_cred_tag: "Experiencia en Sectores Regulados",
+    sec_cred_title: "Dirección Especializada y Autoridad Técnica",
+    sec_cred_desc: "Tatiana Lovric dirige intervenciones en minería, sector forestal e industria pesada, combinando derecho corporativo, auditorías ISO 14001:2026 y gestión contractual CCMP con más de 18 años de trayectoria ejecutiva y 100% de conformidad en auditorías.",
     cred1_title: "Tatiana Lovric · Socia Directora / Lead Counsel",
     cred1_sub: "Abogada & Licenciada en Ciencias Políticas (Universidad Central de Venezuela)",
     cred2_title: "Auditora Senior Líder ISO 14001:2026 & HSEQ (+18 años de liderazgo)",
-    cred2_sub: "Sistemas de Gestión Ambiental, Calidad, Seguridad y Riesgo Regulatorio",
+    cred2_sub: "Gestión ambiental, control de riesgos operativos e inspecciones en minería, forestal e industria",
     cred3_title: "Certified Contract Management Professional (CCMP) & CES",
-    cred3_sub: "Especialista Ambiental Certificada y Gestión Contractual Internacional",
-    cred4_title: "Máster en Ecoauditorías & MSc en Gestión Ambiental",
-    cred4_sub: "Planificación Empresarial del Medio Ambiente y MBA Internacional",
+    cred3_sub: "Gestión contractual internacional y especialista ambiental certificada",
+    cred4_title: "Máster en Ecoauditorías & Planificación Empresarial",
+    cred4_sub: "Prevención de pasivos ambientales, cumplimiento regulatorio y MBA internacional",
     stat1: "Años de Liderazgo Ejecutivo",
     stat2: "Conformidad en Auditorías ISO/HSEQ",
-    stat3: "Soluciones Tecnológicas Activas",
+    stat3: "Sectores Clave: Minería, Forestal, Industria",
     stat4: "Alcance y Visión Estratégica",
     sec_faq_tag: "Dudas Habituales",
     sec_faq_title: "Preguntas Frecuentes",
-    sec_faq_desc: "Respuestas directas sobre Terranova Global Solutions y nuestras plataformas tecnológicas activas.",
+    sec_faq_desc: "Respuestas directas sobre Terranova Global Solutions y nuestras plataformas de pre-evaluación.",
     faq_q1: "¿Cómo puedo acceder al Visado de Impacto Verde y Pasaporte ESG de Terranova?",
-    faq_a1: 'Ambas plataformas están desarrolladas e impulsadas por el ecosistema Terranova con acceso directo en línea. Puedes ingresar de inmediato a través de los enlaces de la sección de Soluciones Activas o pulsar directamente sobre <a href="https://visado-impacto-verde.onrender.com" target="_blank" rel="noopener noreferrer">Visado Verde</a> o en la página de <a href="https://pasaporte-sostenibilidad.onrender.com/#/planes" target="_blank" rel="noopener noreferrer">Planes del Pasaporte ESG</a> para seleccionar el esquema de suscripción que mejor se adapte a tu organización.',
+    faq_a1: 'Ambas herramientas cuentan con acceso directo en línea. Puede ingresar a través de los enlaces de la sección de Soluciones o pulsar directamente sobre <a href="https://visado-impacto-verde.onrender.com" target="_blank" rel="noopener noreferrer">Visado Verde</a> o en la página de <a href="https://pasaporte-sostenibilidad.onrender.com/#/planes" target="_blank" rel="noopener noreferrer">Planes del Pasaporte ESG</a> para seleccionar la modalidad técnica requerida.',
     faq_q2: "¿En qué consiste el acompañamiento en auditorías ISO 14001/HSEQ y compliance?",
-    faq_a2: "Bajo la dirección de Tatiana Lovric (Auditora Senior ISO 14001:2026/HSEQ), efectuamos un diagnóstico exhaustivo de la situación regulatoria de tu empresa, identificamos brechas normativas (gap analysis), estructuramos la documentación requerida y preparamos a tu organización para afrontar con éxito auditorías de certificación ante organismos independientes y acreditados, garantizando blindaje pleno ante inspecciones ambientales y corporativas.",
+    faq_a2: "Bajo la dirección de Tatiana Lovric (Auditora Senior ISO 14001:2026/HSEQ), efectuamos un diagnóstico exhaustivo de su situación regulatoria, identificamos brechas normativas (gap analysis), estructuramos la documentación requerida y preparamos a su organización para afrontar con éxito auditorías de certificación ante organismos independientes y acreditados, garantizando blindaje pleno ante inspecciones ambientales y corporativas.",
     faq_q3: "¿Cuál es el alcance geográfico de Terranova Global Solutions?",
     faq_a3: "Terranova Global Solutions opera con alcance y visión internacional, asesorando a corporaciones en el diseño de contratos transfronterizos, cumplimiento de directivas de sostenibilidad y logística multimodal para mercados de América, el Caribe y Europa.",
     faq_q4: "¿Cómo se coordina una primera sesión de consultoría estratégica?",
-    faq_a4: "Puedes escribirnos directamente a través del botón de WhatsApp al +58 412 331 2425 o enviarnos un correo electrónico a <strong>tatianalovric@terranovaglobalsolutions.com</strong>. Coordinaremos una sesión de evaluación estratégica en menos de 24 horas.",
-    sec_contact_tag: "Canal Corporativo",
-    sec_contact_title: "Inicie su Consulta Estratégica",
-    sec_contact_desc: "Nuestro equipo responderá a su requerimiento corporativo, auditoría ambiental o implementación tecnológica en menos de 24 horas hábiles.",
+    faq_a4: "Puede escribirnos directamente a través del formulario de cualificación, pulsar el botón de WhatsApp al +58 412 331 2425 o enviar un correo electrónico a <strong>tatianalovric@terranovaglobalsolutions.com</strong>. Coordinaremos una sesión de evaluación en menos de 24 horas.",
+    sec_contact_tag: "Cualificación y Diagnóstico",
+    sec_contact_title: "Solicite su Pre-evaluación de Cumplimiento",
+    sec_contact_desc: "Analizamos su urgencia normativa, auditoría ISO 14001:2026 o blindaje contractual y respondemos en menos de 24 horas hábiles.",
     contact_info_title: "Terranova Global Solutions",
-    contact_info_lead: "Liderazgo legal, ambiental y tecnológico para corporaciones con visión global.",
+    contact_info_lead: "Liderazgo legal, ambiental y técnico para empresas en sectores regulados.",
     contact_label_email: "Correo Electrónico Oficial:",
     contact_label_phone: "Línea Directa / WhatsApp:",
     contact_label_scope: "Alcance de Práctica:",
@@ -85,13 +106,30 @@ const translations = {
     form_label_name: "Nombre y Apellido *",
     form_label_email: "Correo Electrónico Corporativo *",
     form_label_company: "Empresa u Organización *",
-    form_label_message: "Mensaje o Detalle del Requerimiento *",
+    form_label_country: "País de Operación *",
+    form_label_industry: "Sector o Industria *",
+    form_opt_industry_select: "Seleccione su sector...",
+    form_opt_ind_mining: "Minería y Metales",
+    form_opt_ind_forestry: "Sector Forestal y Maderero",
+    form_opt_ind_mfg: "Manufactura e Industria Pesada",
+    form_opt_ind_energy: "Energía, Petróleo y Gas",
+    form_opt_ind_agro: "Agroindustria y Alimentos",
+    form_opt_ind_logistics: "Servicios Corporativos y Logística",
+    form_opt_ind_other: "Otro Sector Regulado",
+    form_label_urgency: "Urgencia o Necesidad Actual *",
+    form_opt_urgency_select: "Seleccione plazo de requerimiento...",
+    form_opt_urg_immediate: "Auditoría o inspección inminente (< 30 días)",
+    form_opt_urg_closure: "Cierre de brechas normativas (1 a 3 meses)",
+    form_opt_urg_strategic: "Planificación estratégica y financiamiento verde",
+    form_opt_urg_preventive: "Diagnóstico preventivo general",
+    form_label_message: "Detalle del Requerimiento *",
     form_check_terms: 'Acepto los <a href="/legal/terminos" target="_blank" rel="noopener noreferrer">Términos y Condiciones de Uso</a> *',
     form_check_privacy: 'He leído y autorizo el tratamiento de mis datos según la <a href="/legal/privacidad" target="_blank" rel="noopener noreferrer">Política de Privacidad</a> *',
-    btn_submit_contact: "Enviar Solicitud de Consulta ➔",
-    form_status_success: "¡Gracias por contactarnos! Su solicitud ha sido procesada y nuestro equipo se comunicará en menos de 24 horas.",
-    form_status_error: "Por favor, complete todos los campos obligatorios y acepte los Términos y la Política de Privacidad.",
-    footer_bio: "Consultoría jurídica corporativa, auditorías ambientales ISO 14001:2026/HSEQ y plataformas tecnológicas avanzadas para la sostenibilidad y gobernanza internacional.",
+    btn_submit_contact: "Solicitar Pre-evaluación de Cumplimiento ➔",
+    form_status_success: "¡Solicitud recibida! Nuestro equipo evaluará sus requerimientos y se comunicará en menos de 24 horas hábiles.",
+    form_status_error: "Por favor complete todos los campos obligatorios y acepte los Términos y la Política de Privacidad.",
+    footer_slogan: "Asesoría Legal, Auditorías ISO 14001:2026 y Soluciones de Cumplimiento",
+    footer_bio: "Consultoría jurídica corporativa, auditorías ambientales ISO 14001:2026/HSEQ y plataformas de pre-evaluación y reporte ESG para sectores regulados.",
     footer_nav_title: "Navegación",
     footer_contact_title: "Contacto Directo",
     footer_loc: "📍 Consultoría Corporativa Internacional",
@@ -103,80 +141,102 @@ const translations = {
     cookie_banner_link: "Política de Cookies",
     cookie_btn_reject: "Rechazar",
     cookie_btn_accept: "Aceptar",
-    wa_msg: "Hola Tatiana, quisiera agendar una consulta estratégica con Terranova Global Solutions."
+    wa_msg: "Hola Tatiana, quisiera solicitar una pre-evaluación de cumplimiento con Terranova Global Solutions."
   },
   en: {
-    meta_title: "Terranova Global Solutions | Where Law, Strategy & Global Vision Converge",
+    meta_title: "Terranova Global Solutions | ISO 14001:2026 Audits, Compliance & ESG Advisory",
     nav_home: "Home",
-    nav_solutions: "Active Solutions",
+    nav_cases: "Case Studies",
+    nav_solutions: "Solutions",
     nav_practice: "Practice Areas",
     nav_credentials: "Credentials",
     nav_faq: "FAQ",
     nav_contact: "Contact",
-    btn_book_consultation: "Book Consultation ➔",
-    hero_badge: "Terranova Ecosystem · Where Law, Strategy & Global Vision Converge",
-    hero_title: 'Legal Certainty, Regulatory Compliance and <span class="gradient-text">Strategic Sustainability</span> for Global Markets',
-    hero_subtitle: "At Terranova Global Solutions, we shield your corporate and industrial operations through ISO 14001:2026/HSEQ environmental audits, contractual governance, and high-impact technology platforms. Where Law, Strategy & Global Vision Converge.",
-    btn_explore_solutions: "Explore Active Solutions ➔",
-    btn_custom_consulting: "Tailored Consulting Services",
-    sec_solutions_tag: "Terranova Technology Ecosystem",
-    sec_solutions_title: "Ready-to-Deploy Platforms & Solutions",
-    sec_solutions_desc: "Active technological solutions developed and powered by the Terranova ecosystem to accelerate corporate sustainability and governance.",
-    vverde_badge: "Active Solution · Terranova Ecosystem",
+    btn_primary_cta: "Request Compliance Pre-Assessment ➔",
+    hero_badge: "Environmental Audits & Corporate Legal Shielding",
+    hero_title: 'Avoid Sanctions and Pass Your <span class="gradient-text">ISO 14001:2026 & ESG</span> Audits',
+    hero_subtitle: "We guide mid-market and industrial corporations through regulatory gap closure, technical audit readiness for green financing, and cross-border contractual protection.",
+    sec_cases_tag: "Proven Track Record",
+    sec_cases_title: "Application Case Studies in Regulated Sectors",
+    sec_cases_desc: "Strategic interventions delivering verifiable results in penalty avoidance, operational permits, and cross-border legal shielding.",
+    case1_badge: "Mining & Heavy Industry",
+    case1_title: "Preventive Transition to ISO 14001:2026",
+    case1_problem: "Imminent threat of operational shutdown and fines due to outdated environmental and water compliance matrices.",
+    case1_action: "Regulatory gap audit, integration of climate risks (Clause 6.3), and technical mitigation protocols.",
+    case1_result: "<strong>Zero fines imposed</strong>, 100% audit conformity, and uninterrupted industrial operations.",
+    case2_badge: "Forestry & Manufacturing",
+    case2_title: "Export Dossier Remediation",
+    case2_problem: "Customs cargo impoundment due to non-conformities in sustainability due diligence records.",
+    case2_action: "Expedited technical pre-assessment, structuring of evidentiary dossiers, and legal defense before regulatory bodies.",
+    case2_result: "<strong>Cargo released within 15 business days</strong> and permanent international trade clearance secured.",
+    case3_badge: "Corporate Governance",
+    case3_title: "Contract Shielding under CCMP Standards",
+    case3_problem: "Exposure to multi-million dollar dispute claims resulting from ambiguous terms in cross-border supply contracts.",
+    case3_action: "Restructuring of strategic contracts, environmental risk reallocation, and formal dispute governance protocols.",
+    case3_result: "<strong>85% reduction in contingent liability exposure</strong> and robust asset protection across jurisdictions.",
+    label_problem: "Problem",
+    label_action: "Intervention",
+    label_result: "Result",
+    cases_cta_title: "Is your organization facing an imminent inspection or audit?",
+    cases_cta_desc: "We analyze your regulatory gap status and prepare your technical roadmap within 24 business hours.",
+    sec_solutions_tag: "Diagnostic & Traceability",
+    sec_solutions_title: "Technical Pre-Assessment Tools",
+    sec_solutions_desc: "Regulatory gap diagnostics and technical dossier structuring for third-party audits and green financing.",
+    vverde_badge: "Regulatory Pre-Assessment",
     vverde_title: "Green Impact Visa",
-    vverde_desc: "Technological platform developed by Terranova Global Solutions for eligibility pre-assessment, sustainability gap analysis, and structuring technical dossiers for corporate projects and operations.",
-    vverde_feat1: "✔ Objective assessment of green parameters and metrics.",
-    vverde_feat2: "✔ Documented backing for rigorous regulatory requirements.",
-    vverde_feat3: "✔ Streamlined preparation of dossiers for audits and second-party opinions (SPO).",
+    vverde_desc: "Diagnostic tool to identify environmental compliance gaps, evaluate eligibility metrics, and structure audit-ready dossiers.",
+    vverde_feat1: "✔ Objective measurement of environmental criteria.",
+    vverde_feat2: "✔ Technical evidence backing demanding regulatory standards.",
+    vverde_feat3: "✔ Accelerated dossier preparation for audits and Second-Party Opinions (SPO).",
     vverde_btn: "Access Green Visa ➔",
-    esg_badge: "Active Platform · Powered by Terranova",
+    esg_badge: "ESG Diagnostics & Reporting",
     esg_title: "ESG Sustainability Passport",
-    esg_desc: "Comprehensive diagnostic, measurement, reporting, and traceability tool developed by the Terranova ecosystem under international ESG standards.",
-    esg_feat1: "✔ Diagnostic and calculation of standardized ESG indicators.",
-    esg_feat2: "✔ Structured audit-ready reports tailored for global investors.",
-    esg_feat3: "✔ Scalable subscription tiers tailored to company size and sector.",
+    esg_desc: "Calculation and reporting of normalized ESG metrics aligned with international directives to facilitate investment.",
+    esg_feat1: "✔ Standardized ESG index calculation and gap analysis.",
+    esg_feat2: "✔ Technical reports ready for external audits and investment committees.",
+    esg_feat3: "✔ Scalable subscription tiers aligned with operational scale.",
     esg_btn: "View Plans & Pricing ➔",
     compliance_notice: '<span class="compliance-icon">⚖️</span><p><strong>Regulatory Scope Notice:</strong> Preliminary self-declared assessment for orientation and preparation purposes only. Does not replace an audit or certification issued by a conformity assessment body accredited under ISO/IEC 17029.</p>',
-    sec_practice_tag: "High-Level Advisory",
+    sec_practice_tag: "Technical & Legal Advisory",
     sec_practice_title: "Strategic Consulting Practice Areas",
-    sec_practice_desc: "Comprehensive technical, legal, and operational advisory for corporations engaged in cross-border operations and regulated industries.",
+    sec_practice_desc: "Technical, legal, and operational advisory for corporations operating across borders in regulated sectors.",
     pra_card1_title: "Environmental Law & Management",
-    pra_card1_desc: "Regulatory eco-audits, comprehensive environmental permits, design and advisory in transition and implementation of <strong>ISO 14001:2026</strong> (incorporating change planning under clause 6.3, biodiversity management, climate risks, and digital traceability).",
+    pra_card1_desc: "Regulatory eco-audits, comprehensive environmental permits, and ISO 14001:2026 transition under clause 6.3, climate risk, and biodiversity.",
     pra_card2_title: "Corporate Compliance & Integrity",
-    pra_card2_desc: "Mitigation of sanction risks, design of ethical and anti-corruption protocols, counterparty due diligence, and cross-border regulatory shielding.",
+    pra_card2_desc: "Mitigation of sanction exposure, anti-corruption ethics protocols, counterparty due diligence, and cross-border regulatory shielding.",
     pra_card3_title: "Contract Management & Global Trade",
-    pra_card3_desc: "High-stakes contract negotiation and administration under <strong>CCMP</strong> standards, international logistics optimization, and corporate governance.",
-    sec_cred_tag: "Executive Leadership & Authority",
-    sec_cred_title: "Multidisciplinary Leadership & Authority",
-    sec_cred_desc: "Under the leadership of Tatiana Lovric as Managing Partner and Lead Counsel, Terranova Global Solutions combines the rigor of corporate law with ISO 14001:2026/HSEQ environmental audits and global business strategy, backed by over 18 years of international executive leadership with 100% audit conformity.",
+    pra_card3_desc: "High-stakes contract negotiation and administration under CCMP standards, international logistics optimization, and corporate governance.",
+    sec_cred_tag: "Regulated Sector Experience",
+    sec_cred_title: "Specialized Leadership & Technical Authority",
+    sec_cred_desc: "Tatiana Lovric leads critical interventions across mining, forestry, and heavy industry, combining corporate law, ISO 14001:2026 audits, and CCMP contract management with over 18 years of leadership and 100% audit conformity.",
     cred1_title: "Tatiana Lovric · Managing Partner / Lead Counsel",
     cred1_sub: "Attorney at Law & Political Scientist (Universidad Central de Venezuela)",
     cred2_title: "Senior Lead Auditor ISO 14001:2026 & HSEQ (+18 years of leadership)",
-    cred2_sub: "Environmental Management Systems, Quality, Safety, and Regulatory Risk",
+    cred2_sub: "Environmental management, operational risk control, and audits in mining, forestry, and industry",
     cred3_title: "Certified Contract Management Professional (CCMP) & CES",
-    cred3_sub: "Certified Environmental Specialist & International Contract Management",
-    cred4_title: "Master in Eco-Audits & MSc in Environmental Management",
-    cred4_sub: "Corporate Environmental Planning & International MBA",
+    cred3_sub: "International contract management and Certified Environmental Specialist",
+    cred4_title: "Master in Eco-Audits & Environmental Management",
+    cred4_sub: "Corporate environmental planning, regulatory compliance, and International MBA",
     stat1: "Years of Executive Leadership",
     stat2: "Conformity in ISO/HSEQ Audits",
-    stat3: "Active Tech Solutions",
+    stat3: "Key Sectors: Mining, Forestry, Industry",
     stat4: "Global Strategic Reach",
-    sec_faq_tag: "Common Questions",
+    sec_faq_tag: "Common Inquiries",
     sec_faq_title: "Frequently Asked Questions",
-    sec_faq_desc: "Direct answers regarding Terranova Global Solutions and our active technological platforms.",
+    sec_faq_desc: "Direct answers regarding Terranova Global Solutions and our pre-assessment tools.",
     faq_q1: "How can I access Terranova's Green Impact Visa and ESG Passport?",
-    faq_a1: 'Both platforms are developed and powered by the Terranova ecosystem with direct online access. You can access them immediately through the Active Solutions links or visit directly <a href="https://visado-impacto-verde.onrender.com" target="_blank" rel="noopener noreferrer">Green Visa</a> or <a href="https://pasaporte-sostenibilidad.onrender.com/#/planes" target="_blank" rel="noopener noreferrer">ESG Passport Plans</a> to select the subscription tier best suited for your organization.',
+    faq_a1: 'Both tools offer direct online access. You can access them via the Solutions section or go directly to <a href="https://visado-impacto-verde.onrender.com" target="_blank" rel="noopener noreferrer">Green Visa</a> or <a href="https://pasaporte-sostenibilidad.onrender.com/#/planes" target="_blank" rel="noopener noreferrer">ESG Passport Plans</a> to choose your tier.',
     faq_q2: "What does the ISO 14001/HSEQ and compliance advisory entail?",
-    faq_a2: "Led by Tatiana Lovric (Senior ISO 14001:2026/HSEQ Auditor), we conduct a thorough diagnostic of your corporate regulatory status, identify compliance gaps (gap analysis), structure all mandatory technical documentation, and prepare your organization to successfully pass certification audits by accredited independent bodies, ensuring robust defense during inspections.",
+    faq_a2: "Led by Tatiana Lovric (Senior ISO 14001:2026/HSEQ Auditor), we conduct an exhaustive audit of your corporate regulatory standing, identify compliance gaps (gap analysis), structure all mandatory documentation, and prepare your organization to successfully pass certification audits by accredited independent bodies.",
     faq_q3: "What is the geographic scope of Terranova Global Solutions?",
-    faq_a3: "Terranova Global Solutions operates with global scope and vision, advising corporations on cross-border contract design, sustainability compliance directives, and multimodal logistics across the Americas, Caribbean, and Europe.",
+    faq_a3: "Terranova Global Solutions operates internationally, advising corporations on cross-border contract design, sustainability compliance directives, and multimodal logistics across the Americas, Caribbean, and Europe.",
     faq_q4: "How do I schedule an initial strategic consulting session?",
-    faq_a4: "Reach out directly via the WhatsApp button at +58 412 331 2425 or email us at <strong>tatianalovric@terranovaglobalsolutions.com</strong>. We will coordinate a strategic assessment session within 24 hours.",
-    sec_contact_tag: "Corporate Channel",
-    sec_contact_title: "Initiate Your Strategic Consultation",
-    sec_contact_desc: "Our team will respond to your corporate requirement, environmental audit, or technological deployment within 24 business hours.",
+    faq_a4: "Fill out our qualification form, click the WhatsApp button at +58 412 331 2425, or email us at <strong>tatianalovric@terranovaglobalsolutions.com</strong>. We will coordinate an assessment session within 24 business hours.",
+    sec_contact_tag: "Qualification & Diagnostic",
+    sec_contact_title: "Request Your Compliance Pre-Assessment",
+    sec_contact_desc: "We analyze your regulatory urgency, ISO 14001:2026 audit, or contract risk and respond within 24 business hours.",
     contact_info_title: "Terranova Global Solutions",
-    contact_info_lead: "Legal, environmental, and technological leadership for corporations with a global vision.",
+    contact_info_lead: "Legal, environmental, and technical leadership for companies in regulated sectors.",
     contact_label_email: "Official Corporate Email:",
     contact_label_phone: "Direct Line / WhatsApp:",
     contact_label_scope: "Practice Scope:",
@@ -185,13 +245,30 @@ const translations = {
     form_label_name: "Full Name *",
     form_label_email: "Corporate Email *",
     form_label_company: "Company or Organization *",
-    form_label_message: "Message or Scope of Inquiry *",
+    form_label_country: "Country of Operation *",
+    form_label_industry: "Sector or Industry *",
+    form_opt_industry_select: "Select your sector...",
+    form_opt_ind_mining: "Mining & Metals",
+    form_opt_ind_forestry: "Forestry & Timber",
+    form_opt_ind_mfg: "Manufacturing & Heavy Industry",
+    form_opt_ind_energy: "Energy, Oil & Gas",
+    form_opt_ind_agro: "Agribusiness & Food",
+    form_opt_ind_logistics: "Corporate Services & Logistics",
+    form_opt_ind_other: "Other Regulated Sector",
+    form_label_urgency: "Urgency or Current Need *",
+    form_opt_urgency_select: "Select required timeline...",
+    form_opt_urg_immediate: "Imminent audit or inspection (< 30 days)",
+    form_opt_urg_closure: "Regulatory gap closure (1 to 3 months)",
+    form_opt_urg_strategic: "Strategic planning & green financing",
+    form_opt_urg_preventive: "General preventive diagnostic",
+    form_label_message: "Details of Requirement *",
     form_check_terms: 'I accept the <a href="/legal/terminos" target="_blank" rel="noopener noreferrer">Terms and Conditions of Use</a> *',
     form_check_privacy: 'I have read and authorize data processing per the <a href="/legal/privacidad" target="_blank" rel="noopener noreferrer">Privacy Policy</a> *',
-    btn_submit_contact: "Submit Consultation Request ➔",
-    form_status_success: "Thank you for reaching out! Your request has been processed and our team will contact you within 24 hours.",
+    btn_submit_contact: "Request Compliance Pre-Assessment ➔",
+    form_status_success: "Request received! Our team will review your specifications and contact you within 24 business hours.",
     form_status_error: "Please complete all required fields and accept both the Terms and Privacy Policy.",
-    footer_bio: "Corporate legal consulting, ISO 14001:2026/HSEQ environmental audits, and advanced technology platforms for international sustainability and governance.",
+    footer_slogan: "Where Law, Strategy & Global Vision Converge",
+    footer_bio: "Corporate legal consulting, ISO 14001:2026/HSEQ environmental audits, and ESG pre-assessment and reporting platforms for regulated sectors.",
     footer_nav_title: "Navigation",
     footer_contact_title: "Direct Contact",
     footer_loc: "📍 International Corporate Consulting",
@@ -203,7 +280,7 @@ const translations = {
     cookie_banner_link: "Cookie Policy",
     cookie_btn_reject: "Decline",
     cookie_btn_accept: "Accept",
-    wa_msg: "Hello Tatiana, I would like to schedule a strategic consultation with Terranova Global Solutions."
+    wa_msg: "Hello Tatiana, I would like to request a compliance pre-assessment with Terranova Global Solutions."
   }
 };
 
@@ -233,13 +310,10 @@ function setLanguage(lang) {
   if (btnEs) btnEs.classList.toggle('active', lang === 'es');
   if (btnEn) btnEn.classList.toggle('active', lang === 'en');
 
-  // Actualizar los enlaces de WhatsApp con el número +58 412 331 2425 y mensaje traducido
+  // Actualizar el enlace del botón flotante de WhatsApp
   const encodedMsg = encodeURIComponent(t.wa_msg);
   const waUrl = `https://wa.me/584123312425?text=${encodedMsg}`;
-
-  const headerCta = document.getElementById('header-cta');
   const waFloat = document.getElementById('whatsapp-float');
-  if (headerCta) headerCta.href = waUrl;
   if (waFloat) waFloat.href = waUrl;
 }
 
@@ -274,7 +348,7 @@ function initCookieBanner() {
 }
 
 // ===================================================================
-// FORMULARIO DE CONTACTO CON DOBLE CHECKBOX OBLIGATORIO
+// FORMULARIO DE CUALIFICACIÓN SDR CON DOBLE CHECKBOX OBLIGATORIO
 // ===================================================================
 function initContactForm() {
   const form = document.getElementById('contact-form');
@@ -307,12 +381,18 @@ function initContactForm() {
       return;
     }
 
-    const name = document.getElementById('contact-name').value.trim();
-    const email = document.getElementById('contact-email').value.trim();
-    const company = document.getElementById('contact-company').value.trim();
-    const message = document.getElementById('contact-message').value.trim();
+    const name = document.getElementById('contact-name')?.value.trim();
+    const email = document.getElementById('contact-email')?.value.trim();
+    const company = document.getElementById('contact-company')?.value.trim();
+    const country = document.getElementById('contact-country')?.value.trim();
+    const industrySelect = document.getElementById('contact-industry');
+    const urgencySelect = document.getElementById('contact-urgency');
+    const message = document.getElementById('contact-message')?.value.trim();
 
-    if (!name || !email || !company || !message) {
+    const industry = industrySelect?.options[industrySelect.selectedIndex]?.text || '';
+    const urgency = urgencySelect?.options[urgencySelect.selectedIndex]?.text || '';
+
+    if (!name || !email || !company || !country || !industrySelect?.value || !urgencySelect?.value || !message) {
       if (statusMsg) {
         statusMsg.className = 'form-status-msg error';
         statusMsg.innerHTML = t.form_status_error;
@@ -321,12 +401,15 @@ function initContactForm() {
       return;
     }
 
-    // Preparar mensaje para canal directo de WhatsApp
+    // Preparar mensaje detallado para canal seguro de WhatsApp
     const waText = encodeURIComponent(
-      `*Consulta Terranova Global Solutions*\n` +
+      `*Solicitud de Pre-evaluación de Cumplimiento*\n` +
       `*Nombre:* ${name}\n` +
       `*Email:* ${email}\n` +
       `*Empresa:* ${company}\n` +
+      `*País:* ${country}\n` +
+      `*Sector:* ${industry}\n` +
+      `*Urgencia:* ${urgency}\n` +
       `*Requerimiento:* ${message}\n` +
       `*Consentimiento Legal:* Términos y Privacidad aceptados conforme a RGPD.`
     );
