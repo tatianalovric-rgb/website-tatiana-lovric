@@ -21,6 +21,11 @@ const server = http.createServer((req, res) => {
   let safeUrl = req.url.split('?')[0];
   let filePath = path.join(__dirname, safeUrl === '/' ? 'index.html' : safeUrl);
 
+  // Soporte para Clean URLs (ej. /legal/terminos -> /legal/terminos.html)
+  if (!path.extname(filePath) && fs.existsSync(filePath + '.html')) {
+    filePath = filePath + '.html';
+  }
+
   fs.stat(filePath, (err, stats) => {
     if (err || !stats.isFile()) {
       res.writeHead(404, { 'Content-Type': 'text/plain; charset=UTF-8' });

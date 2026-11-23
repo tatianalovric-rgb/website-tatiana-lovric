@@ -116,6 +116,7 @@
         <a href="#areas" class="nav-link" data-i18n="nav_practice">Áreas de Práctica</a>
         <a href="#credenciales" class="nav-link" data-i18n="nav_credentials">Credenciales</a>
         <a href="#faq" class="nav-link" data-i18n="nav_faq">FAQ</a>
+        <a href="#contacto" class="nav-link" data-i18n="nav_contact">Contacto</a>
 
         <!-- SELECTOR DE IDIOMA -->
         <div class="lang-switch-wrapper">
@@ -384,13 +385,110 @@
     </div>
   </section>
 
+  <!-- ==================== SECCIÓN DE CONTACTO & CONSULTORÍA ==================== -->
+  <section class="section contact-section" id="contacto">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="sec_contact_tag">Canal Corporativo</span>
+        <h2 class="section-title" data-i18n="sec_contact_title">Inicie su Consulta Estratégica</h2>
+        <p class="section-description" data-i18n="sec_contact_desc">Nuestro equipo responderá a su requerimiento corporativo, auditoría ambiental o implementación tecnológica en menos de 24 horas hábiles.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Tarjeta de Información de Contacto -->
+        <div class="contact-info-card">
+          <h3 data-i18n="contact_info_title">Terranova Global Solutions</h3>
+          <p class="contact-info-subtitle" data-i18n="contact_info_lead">Liderazgo legal, ambiental y tecnológico para corporaciones con visión global.</p>
+          
+          <div class="contact-channels">
+            <div class="channel-item">
+              <span class="channel-icon">✉️</span>
+              <div>
+                <strong data-i18n="contact_label_email">Correo Electrónico Oficial:</strong>
+                <a href="mailto:tatianalovric@terranovaglobalsolutions.com" class="channel-link">tatianalovric@terranovaglobalsolutions.com</a>
+              </div>
+            </div>
+
+            <div class="channel-item">
+              <span class="channel-icon">📱</span>
+              <div>
+                <strong data-i18n="contact_label_phone">Línea Directa / WhatsApp:</strong>
+                <a href="https://wa.me/584123312425?text=Hola%20Tatiana%2C%20quisiera%20agendar%20una%20consulta%20estrat%C3%A9gica%20con%20Terranova%20Global%20Solutions." target="_blank" rel="noopener noreferrer" class="channel-link">+58 412 331 2425</a>
+              </div>
+            </div>
+
+            <div class="channel-item">
+              <span class="channel-icon">🌐</span>
+              <div>
+                <strong data-i18n="contact_label_scope">Alcance de Práctica:</strong>
+                <p data-i18n="contact_scope_text">Internacional · América Latina, Caribe, Estados Unidos y Unión Europea</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-disclaimer-box">
+            <p data-i18n="contact_guarantee_text">🔒 <strong>Compromiso de Confidencialidad:</strong> Toda información técnica o corporativa suministrada es tratada bajo estrictos acuerdos de confidencialidad y secreto profesional.</p>
+          </div>
+        </div>
+
+        <!-- Formulario de Contacto Corporativo -->
+        <div class="contact-form-card">
+          <form id="contact-form" class="corporate-form" novalidate>
+            <div class="form-group">
+              <label for="contact-name" data-i18n="form_label_name">Nombre y Apellido *</label>
+              <input type="text" id="contact-name" name="name" required placeholder="Ej. Dr. Carlos Mendoza" class="form-input">
+            </div>
+
+            <div class="form-group">
+              <label for="contact-email" data-i18n="form_label_email">Correo Electrónico Corporativo *</label>
+              <input type="email" id="contact-email" name="email" required placeholder="nombre@empresa.com" class="form-input">
+            </div>
+
+            <div class="form-group">
+              <label for="contact-company" data-i18n="form_label_company">Empresa u Organización *</label>
+              <input type="text" id="contact-company" name="company" required placeholder="Ej. Corporación Andina S.A." class="form-input">
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message" data-i18n="form_label_message">Mensaje o Detalle del Requerimiento *</label>
+              <textarea id="contact-message" name="message" rows="4" required placeholder="Describa brevemente el alcance de su proyecto, auditoría ISO 14001:2026 o consulta..." class="form-input form-textarea"></textarea>
+            </div>
+
+            <!-- DOBLE CHECKBOX OBLIGATORIO SIN PREMARCAR -->
+            <div class="form-checkboxes">
+              <div class="checkbox-item">
+                <input type="checkbox" id="terms-consent" name="terms_consent" class="custom-checkbox" required>
+                <label for="terms-consent" class="checkbox-label" data-i18n="form_check_terms">
+                  Acepto los <a href="/legal/terminos" target="_blank" rel="noopener noreferrer">Términos y Condiciones de Uso</a> *
+                </label>
+              </div>
+
+              <div class="checkbox-item">
+                <input type="checkbox" id="privacy-consent" name="privacy_consent" class="custom-checkbox" required>
+                <label for="privacy-consent" class="checkbox-label" data-i18n="form_check_privacy">
+                  He leído y autorizo el tratamiento de mis datos según la <a href="/legal/privacidad" target="_blank" rel="noopener noreferrer">Política de Privacidad</a> *
+                </label>
+              </div>
+            </div>
+
+            <button type="submit" id="btn-contact-submit" class="btn btn-primary btn-submit-form" disabled data-i18n="btn_submit_contact">
+              Enviar Solicitud de Consulta ➔
+            </button>
+
+            <div id="contact-form-status" class="form-status-msg" style="display: none;"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ==================== FOOTER ==================== -->
   <footer class="footer-corporate">
     <div class="container footer-content">
       <div class="footer-brand">
         <h3 class="footer-title">Terranova Global Solutions</h3>
         <p class="footer-slogan">Where Law, Strategy & Global Vision Converge</p>
-        <p class="footer-bio" data-i18n="footer_bio">Consultoría jurídica corporativa, auditorías ambientales ISO 14001/HSEQ y plataformas tecnológicas avanzadas para la sostenibilidad y gobernanza internacional.</p>
+        <p class="footer-bio" data-i18n="footer_bio">Consultoría jurídica corporativa, auditorías ambientales ISO 14001:2026/HSEQ y plataformas tecnológicas avanzadas para la sostenibilidad y gobernanza internacional.</p>
       </div>
 
       <div class="footer-links">
@@ -401,6 +499,7 @@
           <li><a href="#areas" data-i18n="nav_practice">Áreas de Práctica</a></li>
           <li><a href="#credenciales" data-i18n="nav_credentials">Credenciales</a></li>
           <li><a href="#faq" data-i18n="nav_faq">FAQ</a></li>
+          <li><a href="#contacto" data-i18n="nav_contact">Contacto</a></li>
         </ul>
       </div>
 
@@ -416,13 +515,31 @@
       <div class="container footer-bottom-flex">
         <p>&copy; 2026 Terranova Global Solutions. <span data-i18n="footer_rights">Todos los derechos reservados.</span></p>
         <div class="footer-legal">
-          <a href="#" data-i18n="footer_legal_notice">Aviso Legal</a>
+          <a href="/legal/terminos" data-i18n="footer_legal_notice">Términos y Aviso Legal</a>
           <span>·</span>
-          <a href="#" data-i18n="footer_privacy">Política de Privacidad</a>
+          <a href="/legal/privacidad" data-i18n="footer_privacy">Política de Privacidad</a>
+          <span>·</span>
+          <a href="/legal/cookies" data-i18n="footer_cookies">Política de Cookies</a>
         </div>
       </div>
     </div>
   </footer>
+
+  <!-- ==================== BANNER DE COOKIES (CONSENTIMIENTO PREVIO) ==================== -->
+  <div id="cookie-banner" class="cookie-banner" role="dialog" aria-live="polite" aria-label="Consentimiento de Cookies" style="display: none;">
+    <div class="cookie-banner-content">
+      <div class="cookie-banner-text">
+        <span class="cookie-icon">🍪</span>
+        <p data-i18n="cookie_banner_text">
+          Utilizamos cookies técnicas necesarias para el funcionamiento del sitio y analíticas anónimas para mejorar su experiencia. Para más detalles, consulte nuestra <a href="/legal/cookies" class="cookie-link" data-i18n="cookie_banner_link">Política de Cookies</a>.
+        </p>
+      </div>
+      <div class="cookie-banner-actions">
+        <button id="btn-cookie-reject" class="btn btn-cookie-reject" data-i18n="cookie_btn_reject">Rechazar</button>
+        <button id="btn-cookie-accept" class="btn btn-cookie-accept" data-i18n="cookie_btn_accept">Aceptar</button>
+      </div>
+    </div>
+  </div>
 
   <!-- ==================== BOTÓN FLOTANTE PERMANENTE DE WHATSAPP ==================== -->
   <a href="https://wa.me/584123312425?text=Hola%20Tatiana%2C%20quisiera%20agendar%20una%20consulta%20estrat%C3%A9gica%20con%20Terranova%20Global%20Solutions."

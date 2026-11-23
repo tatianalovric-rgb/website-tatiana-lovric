@@ -5,7 +5,7 @@
   <!-- Página principal bilingüe con anotaciones hreflang -->
   <url>
     <loc>https://terranova-global-solutions.vercel.app/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://terranova-global-solutions.vercel.app/?lang=es" />
@@ -16,7 +16,7 @@
   <!-- Enlace de anclaje prioritario: Plataformas y Soluciones Activas del Ecosistema Terranova -->
   <url>
     <loc>https://terranova-global-solutions.vercel.app/#soluciones</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -24,7 +24,7 @@
   <!-- Enlace de anclaje: Áreas de Consultoría Estratégica -->
   <url>
     <loc>https://terranova-global-solutions.vercel.app/#areas</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -32,7 +32,7 @@
   <!-- Enlace de anclaje: Credenciales y Trayectoria Ejecutiva -->
   <url>
     <loc>https://terranova-global-solutions.vercel.app/#credenciales</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -40,9 +40,39 @@
   <!-- Enlace de anclaje: Preguntas Frecuentes (FAQ) -->
   <url>
     <loc>https://terranova-global-solutions.vercel.app/#faq</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+
+  <!-- Enlace de anclaje: Contacto y Formulario Corporativo -->
+  <url>
+    <loc>https://terranova-global-solutions.vercel.app/#contacto</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Rutas Legales Oficiales y Cumplimiento Normativo -->
+  <url>
+    <loc>https://terranova-global-solutions.vercel.app/legal/terminos</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <url>
+    <loc>https://terranova-global-solutions.vercel.app/legal/privacidad</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <url>
+    <loc>https://terranova-global-solutions.vercel.app/legal/cookies</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
   </url>
 
 </urlset>
