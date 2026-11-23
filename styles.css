@@ -473,6 +473,37 @@ body {
   box-shadow: 0 6px 24px rgba(245, 158, 11, 0.45);
 }
 
+/* Aviso de Alcance Normativo (Anti-Greenwashing Directiva UE 2024/825 y SIC) */
+.compliance-notice {
+  margin-top: 36px;
+  background: rgba(17, 23, 40, 0.75);
+  border: 1px solid var(--border-color);
+  border-left: 3px solid var(--accent-cyan);
+  border-radius: 12px;
+  padding: 16px 22px;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  backdrop-filter: blur(8px);
+}
+
+.compliance-icon {
+  font-size: 1.3rem;
+  line-height: 1.4;
+  flex-shrink: 0;
+}
+
+.compliance-notice p {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+  margin: 0;
+}
+
+.compliance-notice strong {
+  color: var(--text-primary);
+}
+
 /* ===================================================================
    ÁREAS DE PRÁCTICA
 =================================================================== */
