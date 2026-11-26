@@ -152,14 +152,17 @@ module.exports = async function handler(req, res) {
       } catch (emailErr) {
         console.error('[Email] Fallo en conexión con Resend:', emailErr.message);
       }
-    } else if (process.env.WEB3FORMS_ACCESS_KEY) {
+    } else {
+      // Notificación activa vía Web3Forms (prioridad variable de entorno, fallback clave configurada)
+      const web3FormsKey = process.env.WEB3FORMS_ACCESS_KEY || '71a54043-ffb1-4822-bd9b-2b428f4d48d4';
       try {
         const w3fResponse = await fetch('https://api.web3forms.com/submit', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
-            access_key: process.env.WEB3FORMS_ACCESS_KEY,
-            to: corporateEmail,
+            access_key: web3FormsKey,
+            to: 'tatianalovric@terranovaglobalsolutions.com',
+            cc: 'tatianalovric@gmail.com',
             from_name: 'Terranova Web SDR',
             subject: `[Nuevo Lead SDR] ${leadData.company} - ${leadData.urgency}`,
             name: leadData.name,
@@ -169,19 +172,21 @@ module.exports = async function handler(req, res) {
             industry: leadData.industry,
             urgency: leadData.urgency,
             message: leadData.message,
-            consent_log: JSON.stringify(consent_log)
+            consent_log: JSON.stringify(consent_log, null, 2)
           })
         });
 
         if (w3fResponse.ok) {
+          const w3fData = await w3fResponse.json().catch(() => ({}));
           emailNotified = true;
-          console.log('[Email] Notificación enviada con éxito vía Web3Forms');
+          console.log('[Email] Notificación enviada con éxito vía Web3Forms:', w3fData);
+        } else {
+          const errText = await w3fResponse.text();
+          console.warn('[Email] Web3Forms devolvió status no-ok:', w3fResponse.status, errText);
         }
       } catch (w3fErr) {
         console.error('[Email] Fallo en conexión con Web3Forms:', w3fErr.message);
       }
-    } else {
-      console.log('[Email] Modo de captura pasiva (Logs de servidor): RESEND_API_KEY / WEB3FORMS_ACCESS_KEY no configurados en variables de entorno.');
     }
 
     // Responder con éxito al cliente
