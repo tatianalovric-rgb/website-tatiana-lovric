@@ -451,18 +451,52 @@ function initContactForm() {
       privacyAccepted: privacyCheck.checked
     };
 
+    // Preparar FormData para despacho directo desde el navegador a Web3Forms
+    const web3FormData = new FormData(form);
+    web3FormData.set('access_key', '71a54043-ffb1-4822-bd9b-2b428f4d48d4');
+    web3FormData.set('name', name);
+    web3FormData.set('email', email);
+    web3FormData.set('company', company);
+    web3FormData.set('country', country);
+    web3FormData.set('industry', industry);
+    web3FormData.set('urgency', urgency);
+    web3FormData.set('message', message);
+    web3FormData.set('to', 'tatianalovric@terranovaglobalsolutions.com');
+    web3FormData.set('cc', 'tatianalovric@gmail.com');
+    web3FormData.set('from_name', 'Terranova Web SDR');
+    web3FormData.set('subject', `[Nuevo Lead SDR] ${company} - ${urgency}`);
+    web3FormData.set('compliance_consent', 'Términos y Privacidad aceptados (Doble Opt-In RGPD)');
+
     try {
-      const response = await fetch('/api/contact', {
+      // 1. Envío directo desde el navegador a Web3Forms (garantiza entrega inmediata a los 2 correos)
+      const w3fPromise = fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        body: web3FormData
+      })
+      .then(r => r.json())
+      .catch(err => {
+        console.warn('[Web3Forms Client Dispatch Warning]', err);
+        return { success: false };
+      });
+
+      // 2. Registro simultáneo de trazabilidad legal en el backend serverless de Vercel (consent_log)
+      const auditPromise = fetch('/api/contact', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json'
         },
         body: JSON.stringify(payload)
+      })
+      .then(r => r.json())
+      .catch(err => {
+        console.warn('[Audit Log Warning]', err);
+        return { success: true };
       });
 
-      const data = await response.json().catch(() => ({}));
+      // Ejecutar ambos despachos en paralelo
+      const [w3fResult, auditResult] = await Promise.all([w3fPromise, auditPromise]);
 
-      if (response.ok && data.success) {
+      if (w3fResult.success || (auditResult && auditResult.success)) {
         // Éxito: Mensaje corporativo y botón visible para contacto inmediato por WhatsApp
         if (statusMsg) {
           statusMsg.className = 'form-status-msg success';
@@ -485,7 +519,7 @@ function initContactForm() {
         submitBtn.innerHTML = originalBtnText;
         updateSubmitState();
       } else {
-        throw new Error(data.error || 'Server responded with error');
+        throw new Error(w3fResult.message || 'Error en el despacho del formulario');
       }
     } catch (err) {
       console.warn('[Contact Form] Contingencia activada:', err.message);

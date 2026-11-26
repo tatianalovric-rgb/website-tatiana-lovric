@@ -536,7 +536,12 @@
 
         <!-- Formulario de Cualificación SDR -->
         <div class="contact-form-card">
-          <form id="contact-form" class="corporate-form" novalidate>
+          <form id="contact-form" class="corporate-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+            <input type="hidden" name="access_key" value="71a54043-ffb1-4822-bd9b-2b428f4d48d4">
+            <input type="hidden" name="to" value="tatianalovric@terranovaglobalsolutions.com">
+            <input type="hidden" name="cc" value="tatianalovric@gmail.com">
+            <input type="hidden" name="from_name" value="Terranova Web SDR">
+            <input type="hidden" name="subject" id="web3forms-subject" value="[Nuevo Lead SDR] Solicitud de Pre-evaluación">
             <div class="form-row">
               <div class="form-group">
                 <label for="contact-name" data-i18n="form_label_name">Nombre y Apellido *</label>
