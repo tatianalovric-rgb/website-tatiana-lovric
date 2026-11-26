@@ -127,8 +127,13 @@ const translations = {
     form_check_terms: 'Acepto los <a href="/legal/terminos" target="_blank" rel="noopener noreferrer">Términos y Condiciones de Uso</a> *',
     form_check_privacy: 'He leído y autorizo el tratamiento de mis datos según la <a href="/legal/privacidad" target="_blank" rel="noopener noreferrer">Política de Privacidad</a> *',
     btn_submit_contact: "Solicitar Pre-evaluación de Cumplimiento ➔",
-    form_status_success: "¡Solicitud recibida! Nuestro equipo evaluará sus requerimientos y se comunicará en menos de 24 horas hábiles.",
+    form_status_submitting: "Enviando solicitud y registrando trazabilidad...",
+    form_status_success_title: "✓ Solicitud Registrada Exitosamente",
+    form_status_success_body: "Hemos registrado su pre-evaluación con trazabilidad de cumplimiento normativo (consent_log). Nuestro equipo legal y técnico evaluará sus requerimientos y se comunicará en menos de 24 horas hábiles.",
+    form_status_wa_prompt: "¿Desea atención prioritaria inmediata?",
+    form_status_wa_btn: "💬 Iniciar conversación inmediata por WhatsApp ➔",
     form_status_error: "Por favor complete todos los campos obligatorios y acepte los Términos y la Política de Privacidad.",
+    form_status_contingency: '⚠️ Ocurrió un inconveniente temporal de conexión. Puede escribirnos directamente a <a href="mailto:tatianalovric@terranovaglobalsolutions.com">tatianalovric@terranovaglobalsolutions.com</a> o contactar por WhatsApp al <a href="https://wa.me/584123312425" target="_blank" rel="noopener noreferrer">+58 412 331 2425</a>.',
     footer_slogan: "Asesoría Legal, Auditorías ISO 14001:2026 y Soluciones de Cumplimiento",
     footer_bio: "Consultoría jurídica corporativa, auditorías ambientales ISO 14001:2026/HSEQ y plataformas de pre-evaluación y reporte ESG para sectores regulados.",
     footer_nav_title: "Navegación",
@@ -267,8 +272,13 @@ const translations = {
     form_check_terms: 'I accept the <a href="/legal/terminos" target="_blank" rel="noopener noreferrer">Terms and Conditions of Use</a> *',
     form_check_privacy: 'I have read and authorize data processing per the <a href="/legal/privacidad" target="_blank" rel="noopener noreferrer">Privacy Policy</a> *',
     btn_submit_contact: "Request Compliance Pre-Assessment ➔",
-    form_status_success: "Request received! Our team will review your specifications and contact you within 24 business hours.",
+    form_status_submitting: "Submitting request and registering compliance log...",
+    form_status_success_title: "✓ Request Registered Successfully",
+    form_status_success_body: "We have registered your pre-assessment with regulatory compliance traceability (consent_log). Our technical team will review your requirements and respond within 24 business hours.",
+    form_status_wa_prompt: "Need immediate priority response?",
+    form_status_wa_btn: "💬 Start immediate conversation on WhatsApp ➔",
     form_status_error: "Please complete all required fields and accept both the Terms and Privacy Policy.",
+    form_status_contingency: '⚠️ A temporary connection issue occurred. Please contact us directly at <a href="mailto:tatianalovric@terranovaglobalsolutions.com">tatianalovric@terranovaglobalsolutions.com</a> or via WhatsApp at <a href="https://wa.me/584123312425" target="_blank" rel="noopener noreferrer">+58 412 331 2425</a>.',
     footer_slogan: "Where Law, Strategy & Global Vision Converge",
     footer_bio: "Corporate legal consulting, ISO 14001:2026/HSEQ environmental audits, and ESG pre-assessment and reporting platforms for regulated sectors.",
     footer_nav_title: "Navigation",
@@ -368,7 +378,7 @@ function initContactForm() {
   termsCheck.addEventListener('change', updateSubmitState);
   privacyCheck.addEventListener('change', updateSubmitState);
 
-  form.addEventListener('submit', (e) => {
+  form.addEventListener('submit', async (e) => {
     e.preventDefault();
 
     const lang = localStorage.getItem('preferred_lang') || 'es';
@@ -403,7 +413,7 @@ function initContactForm() {
       return;
     }
 
-    // Preparar mensaje detallado para canal seguro de WhatsApp
+    // Preparar mensaje detallado para canal secundario de WhatsApp
     const waText = encodeURIComponent(
       `*Solicitud de Pre-evaluación de Cumplimiento*\n` +
       `*Nombre:* ${name}\n` +
@@ -413,21 +423,91 @@ function initContactForm() {
       `*Sector:* ${industry}\n` +
       `*Urgencia:* ${urgency}\n` +
       `*Requerimiento:* ${message}\n` +
-      `*Consentimiento Legal:* Términos y Privacidad aceptados conforme a RGPD.`
+      `*Consentimiento Legal:* Términos y Privacidad aceptados conforme a RGPD / Ley 1581.`
     );
+    const waUrl = `https://wa.me/584123312425?text=${waText}`;
+
+    // Estado visual de carga y bloqueo temporal del botón
+    const originalBtnText = submitBtn.innerHTML;
+    submitBtn.disabled = true;
+    submitBtn.classList.add('loading');
+    submitBtn.innerHTML = `⏳ ${t.form_status_submitting || 'Enviando solicitud...'}`;
 
     if (statusMsg) {
-      statusMsg.className = 'form-status-msg success';
-      statusMsg.innerHTML = t.form_status_success;
+      statusMsg.className = 'form-status-msg loading';
+      statusMsg.innerHTML = `<span class="loading-spinner"></span> ${t.form_status_submitting || 'Enviando solicitud y registrando trazabilidad...'}`;
       statusMsg.style.display = 'block';
     }
 
-    // Abrir canal seguro tras 1 segundo
-    setTimeout(() => {
-      window.open(`https://wa.me/584123312425?text=${waText}`, '_blank');
-      form.reset();
+    const payload = {
+      name,
+      email,
+      company,
+      country,
+      industry,
+      urgency,
+      message,
+      termsAccepted: termsCheck.checked,
+      privacyAccepted: privacyCheck.checked
+    };
+
+    try {
+      const response = await fetch('/api/contact', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify(payload)
+      });
+
+      const data = await response.json().catch(() => ({}));
+
+      if (response.ok && data.success) {
+        // Éxito: Mensaje corporativo y botón visible para contacto inmediato por WhatsApp
+        if (statusMsg) {
+          statusMsg.className = 'form-status-msg success';
+          statusMsg.innerHTML = `
+            <div class="status-success-content">
+              <h4 class="status-title">${t.form_status_success_title}</h4>
+              <p class="status-body">${t.form_status_success_body}</p>
+              <div class="status-wa-followup">
+                <span class="status-wa-prompt">${t.form_status_wa_prompt}</span>
+                <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="btn-whatsapp-followup">
+                  ${t.form_status_wa_btn}
+                </a>
+              </div>
+            </div>
+          `;
+          statusMsg.style.display = 'block';
+        }
+
+        form.reset();
+        submitBtn.innerHTML = originalBtnText;
+        updateSubmitState();
+      } else {
+        throw new Error(data.error || 'Server responded with error');
+      }
+    } catch (err) {
+      console.warn('[Contact Form] Contingencia activada:', err.message);
+      if (statusMsg) {
+        statusMsg.className = 'form-status-msg error';
+        statusMsg.innerHTML = `
+          <div class="status-error-content">
+            <p>${t.form_status_contingency}</p>
+            <div class="status-wa-followup" style="margin-top: 12px;">
+              <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="btn-whatsapp-followup">
+                ${t.form_status_wa_btn}
+              </a>
+            </div>
+          </div>
+        `;
+        statusMsg.style.display = 'block';
+      }
+      submitBtn.innerHTML = originalBtnText;
       updateSubmitState();
-    }, 1200);
+    } finally {
+      submitBtn.classList.remove('loading');
+    }
   });
 }
 

@@ -5,7 +5,7 @@
     { "source": "/legal/terminos", "destination": "/legal/terminos.html" },
     { "source": "/legal/privacidad", "destination": "/legal/privacidad.html" },
     { "source": "/legal/cookies", "destination": "/legal/cookies.html" },
-    { "source": "/(.*)", "destination": "/index.html" }
+    { "source": "/((?!api/).*)", "destination": "/index.html" }
   ],
   "headers": [
     {

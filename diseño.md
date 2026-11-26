@@ -20,6 +20,6 @@
 ## 3. Reglas Estrictas de Maquetación
 - **Legibilidad y Contraste:** Capas de vidrio templado translúcido con desenfoque de fondo (`backdrop-filter: blur(14px)`) para garantizar una lectura nítida sobre fondos oscuros.
 - **Jerarquía de las 2 Soluciones del Ecosistema Terranova:**
-  - **Visado de Impacto Verde:** Acento cian tecnológico (`#00F2FE`) y esmeralda (`#10B981`) con enlace a `https://visado-impacto-verde.onrender.com`.
-  - **Pasaporte ESG:** Acento de oro pulido (`#D4AF37` y `#F59E0B`) con etiqueta *"Plataforma Activa · Desarrollada por Terranova"* y enlace a `https://pasaporte-sostenibilidad.onrender.com/#/planes`.
+  - **Visado de Impacto Verde:** Acento cian tecnológico (`#00F2FE`) y esmeralda (`#10B981`) con enlace a `https://visado-impacto-verde.vercel.app`.
+  - **Pasaporte ESG:** Acento de oro pulido (`#D4AF37` y `#F59E0B`) con etiqueta *"Plataforma Activa · Desarrollada por Terranova"* y enlace a `https://pasaporte-sostenibilidad.vercel.app/planes`.
 - **Diseño Adaptable (Mobile-First):** Apilamiento vertical en móviles (<768px), menú hamburguesa fluido y sin scroll horizontal indeseado (`overflow-x: hidden`).

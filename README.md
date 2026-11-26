@@ -8,8 +8,8 @@ Sitio web corporativo y bilingüe (Español / Inglés) de **Terranova Global Sol
 
 ## 🚀 Soluciones y Plataformas Tecnológicas del Ecosistema Terranova
 
-- **Visado de Impacto Verde:** Pre-evaluación de elegibilidad técnica, diagnóstico de brechas de sostenibilidad y preparación de expedientes ([visado-impacto-verde.onrender.com](https://visado-impacto-verde.onrender.com)).
-- **Pasaporte de Sostenibilidad ESG:** Sistema integral de diagnóstico, medición, reporte y trazabilidad bajo estándares ESG ([pasaporte-sostenibilidad.onrender.com](https://pasaporte-sostenibilidad.onrender.com/#/planes)).
+- **Visado de Impacto Verde:** Pre-evaluación de elegibilidad técnica, diagnóstico de brechas de sostenibilidad y preparación de expedientes ([visado-impacto-verde.vercel.app](https://visado-impacto-verde.vercel.app)).
+- **Pasaporte de Sostenibilidad ESG:** Sistema de diagnóstico, medición, reporte y trazabilidad bajo estándares ESG ([pasaporte-sostenibilidad.vercel.app/planes](https://pasaporte-sostenibilidad.vercel.app/planes)).
 
 ---
 
