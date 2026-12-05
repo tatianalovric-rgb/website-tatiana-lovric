@@ -28,4 +28,4 @@ User-agent: meta-externalagent
 Allow: /
 
 # Archivo de mapa del sitio (Sitemap)
-Sitemap: https://terranova-global-solutions.vercel.app/sitemap.xml
+Sitemap: https://terranovaglobalsolutions.com/sitemap.xml

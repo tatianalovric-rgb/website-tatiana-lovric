@@ -22,17 +22,20 @@ const translations = {
     sec_cases_desc: "Intervenciones estratégicas directas con impacto verificable en mitigación de sanciones, licencias operativas y blindaje legal.",
     case1_badge: "Sector Minero / Industrial",
     case1_title: "Adecuación Preventiva a ISO 14001:2026",
+    case1_meta: '<span class="case-meta-pill">📍 Venezuela (Guayana)</span><span class="case-meta-pill">📘 ISO 14001:2026</span>',
     case1_problem: "Riesgo inminente de paralización operativa y sanciones por desactualización de matrices de cumplimiento ambiental e hídrico.",
     case1_action: "Auditoría de brechas normativas, planificación y gestión de cambios (Cláusula 6.3) e integración de riesgos climáticos y biodiversidad (Cláusulas 4.1, 4.2 y 6.1.4).",
     case1_result: "<strong>Cero multas impuestas</strong>, 100% de conformidad en la auditoría externa y continuidad operativa sin interrupciones.",
-    cases_disclaimer: "🔒 Casos reales de consultoría anonimizados por confidencialidad.",
+    cases_disclaimer: "🔒 Intervenciones reales de consultoría anonimizadas bajo Acuerdos de Confidencialidad (NDA) corporativos, detallando sector, jurisdicción y estándar normativo aplicado.",
     case2_badge: "Sector Forestal / Manufactura",
     case2_title: "Subsanación de Expedientes de Exportación",
+    case2_meta: '<span class="case-meta-pill">📍 Latinoamérica → UE</span><span class="case-meta-pill">📘 Debida Diligencia UE / VSME</span>',
     case2_problem: "Retención aduanera de cargamentos internacionales por observaciones en expedientes de debida diligencia de sostenibilidad.",
     case2_action: "Pre-evaluación técnica acelerada, estructuración del dossier probatorio y representación jurídica regulatoria ante la autoridad.",
     case2_result: "<strong>Desbloqueo de cargamentos en 15 días hábiles</strong> y habilitación permanente para exportación transfronteriza.",
     case3_badge: "Gobernanza Corporativa",
     case3_title: "Blindaje Contractual bajo Estándar CCMP",
+    case3_meta: '<span class="case-meta-pill">📍 Región Andina & Caribe</span><span class="case-meta-pill">📘 Estándar CCMP</span>',
     case3_problem: "Exposición a litigios transfronterizos multimillonarios por cláusulas ambiguas en suministros industriales transfronterizos.",
     case3_action: "Reestructuración de contratos estratégicos, reasignación de riesgos ambientales y protocolos de resolución de disputas.",
     case3_result: "<strong>Eliminación del 85% de pasivos contingentes</strong> y protección patrimonial comercial efectiva.",
@@ -73,15 +76,18 @@ const translations = {
     pra_card3_desc: "Negociación y administración de contratos bajo estándar CCMP, optimización logística internacional y gobernanza societaria.",
     sec_cred_tag: "Experiencia en Sectores Regulados",
     sec_cred_title: "Dirección Especializada y Autoridad Técnica",
-    sec_cred_desc: "Tatiana Lovric dirige intervenciones en minería, sector forestal e industria pesada, combinando derecho corporativo, auditorías ISO 14001:2026 y gestión contractual CCMP con más de 18 años de trayectoria ejecutiva y 100% de conformidad en auditorías.",
+    sec_cred_desc: "Tatiana Lovric dirige intervenciones en minería, sector forestal e industria pesada, combinando experiencia previa como CEO y Gerente General en operaciones forestales y mineras, derecho corporativo, auditorías ISO 14001:2026 y gestión contractual CCMP con más de 18 años de trayectoria ejecutiva y 100% de conformidad en auditorías.",
     cred1_title: "Tatiana Lovric · Socia Directora / Lead Counsel",
-    cred1_sub: "Abogada & Licenciada en Ciencias Políticas (Universidad Central de Venezuela)",
+    cred1_sub: "Abogada & Licenciada en Ciencias Políticas (UCV) · Ex CEO y Gerente General en operaciones forestales y mineras",
     cred2_title: "Auditora Senior Líder ISO 14001:2026 & HSEQ (+18 años de liderazgo)",
     cred2_sub: "Gestión ambiental, control de riesgos operativos e inspecciones en minería, forestal e industria",
     cred3_title: "Certified Contract Management Professional (CCMP) & CES",
     cred3_sub: "Gestión contractual internacional y especialista ambiental certificada",
     cred4_title: "Máster en Ecoauditorías & Planificación Empresarial",
     cred4_sub: "Prevención de pasivos ambientales, cumplimiento regulatorio y MBA internacional",
+    auth_link_linkedin: "🔗 Perfil Verificado en LinkedIn",
+    auth_link_lisa_author: "✍️ Autora en LISA News",
+    auth_link_lisa_article: "📰 Publicación LISA Challenge",
     stat1: "Años de Liderazgo Ejecutivo",
     stat2: "Conformidad en Auditorías ISO/HSEQ",
     stat3: "Sectores Clave: Minería, Forestal, Industria",
@@ -99,9 +105,13 @@ const translations = {
     faq_a4: 'Puede completar el <a href="#contacto" class="channel-link">formulario de cualificación</a> en esta página para registrar los requerimientos de su empresa o escribirnos a <strong>tatianalovric@terranovaglobalsolutions.com</strong>. Coordinaremos una pre-evaluación estratégica en menos de 24 horas.',
     sec_contact_tag: "Cualificación y Diagnóstico",
     sec_contact_title: "Solicite su Pre-evaluación de Cumplimiento",
-    sec_contact_desc: "Analizamos su urgencia normativa, auditoría ISO 14001:2026 o blindaje contractual y respondemos en menos de 24 horas hábiles.",
+    sec_contact_desc: "Pre-evaluación preliminar gratuita ($0 USD): obtenga un diagnóstico en 5–10 minutos con sus 3 brechas críticas y hoja de ruta en menos de 24 horas hábiles.",
     contact_info_title: "Terranova Global Solutions",
     contact_info_lead: "Liderazgo legal, ambiental y técnico para empresas en sectores regulados.",
+    scope_badge_free: "Pre-evaluación Gratuita ($0 USD)",
+    scope_visado_tag: "Visado Bancario ESG aparte: $199 USD",
+    scope_deliverable: "✔ <strong>Entregable (5–10 min):</strong> Diagnóstico preliminar con mapa de madurez por dimensión, detección de las <strong>3 brechas críticas</strong> (ISO 14001:2026 / matriz legal / ESG) y hoja de ruta inicial.",
+    scope_legal_exclusion: "⚖️ <strong>Alcance Normativo:</strong> Diagnóstico orientativo autodeclarado; no sustituye una auditoría ni certificación emitida por organismo acreditado bajo <strong>ISO/IEC 17029</strong>.",
     contact_label_email: "Correo Electrónico Oficial:",
     contact_label_exec: "Línea Ejecutiva Internacional:",
     contact_exec_text: "Habilitada como seguimiento prioritario tras registrar su solicitud en el formulario",
@@ -177,17 +187,20 @@ const translations = {
     sec_cases_desc: "Strategic interventions delivering verifiable results in penalty avoidance, operational permits, and cross-border legal shielding.",
     case1_badge: "Mining & Heavy Industry",
     case1_title: "Preventive Transition to ISO 14001:2026",
+    case1_meta: '<span class="case-meta-pill">📍 Venezuela (Guayana)</span><span class="case-meta-pill">📘 ISO 14001:2026</span>',
     case1_problem: "Imminent threat of operational shutdown and fines due to outdated environmental and water compliance matrices.",
     case1_action: "Regulatory gap audit, planning and management of changes (Clause 6.3), and integration of climate and biodiversity risks (Clauses 4.1, 4.2 & 6.1.4).",
     case1_result: "<strong>Zero fines imposed</strong>, 100% audit conformity, and uninterrupted industrial operations.",
-    cases_disclaimer: "🔒 Real consulting case studies anonymized for confidentiality.",
+    cases_disclaimer: "🔒 Real consulting engagements anonymised under corporate Non-Disclosure Agreements (NDAs), specifying sector, region, and regulatory standard applied.",
     case2_badge: "Forestry & Manufacturing",
     case2_title: "Export Dossier Remediation",
+    case2_meta: '<span class="case-meta-pill">📍 Latin America → EU</span><span class="case-meta-pill">📘 EU Due Diligence / VSME</span>',
     case2_problem: "Customs cargo impoundment due to non-conformities in sustainability due diligence records.",
     case2_action: "Expedited technical pre-assessment, structuring of evidentiary dossiers, and legal defense before regulatory bodies.",
     case2_result: "<strong>Cargo released within 15 business days</strong> and permanent international trade clearance secured.",
     case3_badge: "Corporate Governance",
     case3_title: "Contract Shielding under CCMP Standards",
+    case3_meta: '<span class="case-meta-pill">📍 Andean Region & Caribbean</span><span class="case-meta-pill">📘 CCMP Standard</span>',
     case3_problem: "Exposure to multi-million dollar dispute claims resulting from ambiguous terms in cross-border supply contracts.",
     case3_action: "Restructuring of strategic contracts, environmental risk reallocation, and formal dispute governance protocols.",
     case3_result: "<strong>85% reduction in contingent liability exposure</strong> and robust asset protection across jurisdictions.",
@@ -228,15 +241,18 @@ const translations = {
     pra_card3_desc: "High-stakes contract negotiation and administration under CCMP standards, international logistics optimization, and corporate governance.",
     sec_cred_tag: "Regulated Sector Experience",
     sec_cred_title: "Specialized Leadership & Technical Authority",
-    sec_cred_desc: "Tatiana Lovric leads critical interventions across mining, forestry, and heavy industry, combining corporate law, ISO 14001:2026 audits, and CCMP contract management with over 18 years of leadership and 100% audit conformity.",
+    sec_cred_desc: "Tatiana Lovric leads critical interventions across mining, forestry, and heavy industry, combining prior CEO and General Manager experience in forestry and mining operations with corporate law, ISO 14001:2026 audits, and CCMP contract management across +18 years and 100% audit conformity.",
     cred1_title: "Tatiana Lovric · Managing Partner / Lead Counsel",
-    cred1_sub: "Attorney at Law & Political Scientist (Universidad Central de Venezuela)",
+    cred1_sub: "Attorney at Law & Political Scientist (UCV) · Former CEO & General Manager in forestry and mining operations",
     cred2_title: "Senior Lead Auditor ISO 14001:2026 & HSEQ (+18 years of leadership)",
     cred2_sub: "Environmental management, operational risk control, and audits in mining, forestry, and industry",
     cred3_title: "Certified Contract Management Professional (CCMP) & CES",
     cred3_sub: "International contract management and Certified Environmental Specialist",
     cred4_title: "Master in Eco-Audits & Environmental Management",
     cred4_sub: "Corporate environmental planning, regulatory compliance, and International MBA",
+    auth_link_linkedin: "🔗 Verified LinkedIn Profile",
+    auth_link_lisa_author: "✍️ LISA News Author",
+    auth_link_lisa_article: "📰 LISA Challenge Article",
     stat1: "Years of Executive Leadership",
     stat2: "Conformity in ISO/HSEQ Audits",
     stat3: "Key Sectors: Mining, Forestry, Industry",
@@ -254,9 +270,13 @@ const translations = {
     faq_a4: 'Fill out our <a href="#contacto" class="channel-link">qualification form</a> on this page to register your company data or email us at <strong>tatianalovric@terranovaglobalsolutions.com</strong>. We will coordinate a strategic pre-assessment within 24 business hours.',
     sec_contact_tag: "Qualification & Diagnostic",
     sec_contact_title: "Request Your Compliance Pre-Assessment",
-    sec_contact_desc: "We analyze your regulatory urgency, ISO 14001:2026 audit, or contract risk and respond within 24 business hours.",
+    sec_contact_desc: "Free preliminary pre-assessment ($0 USD): receive a 5–10 minute diagnostic covering your 3 critical gaps and preliminary roadmap within 24 business hours.",
     contact_info_title: "Terranova Global Solutions",
     contact_info_lead: "Legal, environmental, and technical leadership for companies in regulated sectors.",
+    scope_badge_free: "Free Pre-Assessment ($0 USD)",
+    scope_visado_tag: "Separate Banking ESG Visa: $199 USD",
+    scope_deliverable: "✔ <strong>Deliverable (5–10 min):</strong> Preliminary diagnostic with maturity map by dimension, identification of your <strong>3 critical gaps</strong> (ISO 14001:2026 / legal matrix / ESG), and initial roadmap.",
+    scope_legal_exclusion: "⚖️ <strong>Legal Exclusion:</strong> Preliminary self-declared guidance diagnostic; does not replace an audit or certification issued by an accredited conformity assessment body under <strong>ISO/IEC 17029</strong>.",
     contact_label_email: "Official Corporate Email:",
     contact_label_exec: "International Executive Line:",
     contact_exec_text: "Enabled for priority follow-up after submitting the qualification form",
@@ -370,12 +390,14 @@ function initCookieBanner() {
   const consent = localStorage.getItem('terranova_cookie_consent');
   if (!consent) {
     banner.style.display = 'block';
+    document.body.classList.add('cookie-banner-open');
   }
 
   if (btnAccept) {
     btnAccept.addEventListener('click', () => {
       localStorage.setItem('terranova_cookie_consent', 'accepted');
       banner.style.display = 'none';
+      document.body.classList.remove('cookie-banner-open');
     });
   }
 
@@ -383,6 +405,7 @@ function initCookieBanner() {
     btnReject.addEventListener('click', () => {
       localStorage.setItem('terranova_cookie_consent', 'rejected');
       banner.style.display = 'none';
+      document.body.classList.remove('cookie-banner-open');
     });
   }
 }

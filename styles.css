@@ -42,6 +42,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-bottom: 100px;
 }
 
 body {
@@ -50,6 +51,10 @@ body {
   color: var(--text-primary);
   line-height: 1.6;
   overflow-x: hidden;
+}
+
+body.cookie-banner-open {
+  padding-bottom: 88px;
 }
 
 .container {
@@ -1381,28 +1386,27 @@ body {
 }
 
 /* ===================================================================
-   BANNER DE COOKIES (CONSENTIMIENTO PREVIO FLOTANTE)
+   BANNER DE COOKIES (BARRA INFERIOR COMPACTA NO OBSTRUCTIVA)
 =================================================================== */
 .cookie-banner {
   position: fixed;
-  bottom: 24px;
-  left: 24px;
-  right: 100px; /* Evita tapar el botón flotante de WhatsApp */
-  max-width: 680px;
-  background: rgba(17, 23, 40, 0.95);
-  border: 1px solid rgba(0, 242, 254, 0.3);
-  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
-  border-radius: 16px;
-  padding: 18px 24px;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  background: rgba(11, 16, 30, 0.97);
+  border-top: 1px solid rgba(0, 242, 254, 0.35);
+  box-shadow: 0 -8px 30px rgba(0, 0, 0, 0.55);
+  padding: 12px 24px;
   z-index: 998;
   backdrop-filter: blur(14px);
-  animation: slideUpFade 0.4s ease-out;
+  animation: slideUpFade 0.35s ease-out;
 }
 
 @keyframes slideUpFade {
   from {
     opacity: 0;
-    transform: translateY(30px);
+    transform: translateY(20px);
   }
   to {
     opacity: 1;
@@ -1411,30 +1415,32 @@ body {
 }
 
 .cookie-banner-content {
+  max-width: 1200px;
+  margin: 0 auto;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 20px;
+  gap: 16px;
   flex-wrap: wrap;
 }
 
 .cookie-banner-text {
   display: flex;
   align-items: center;
-  gap: 14px;
+  gap: 10px;
   flex: 1;
-  min-width: 260px;
+  min-width: 240px;
 }
 
 .cookie-icon {
-  font-size: 1.8rem;
+  font-size: 1.35rem;
   line-height: 1;
 }
 
 .cookie-banner-text p {
   color: var(--text-secondary);
-  font-size: 0.86rem;
-  line-height: 1.5;
+  font-size: 0.8rem;
+  line-height: 1.4;
   margin: 0;
 }
 
@@ -1499,9 +1505,21 @@ body {
   .contact-grid {
     grid-template-columns: 1fr;
   }
+  body.cookie-banner-open {
+    padding-bottom: 130px;
+  }
   .cookie-banner {
-    right: 24px;
-    bottom: 90px; /* Deja espacio al botón flotante de WhatsApp en móviles */
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 10px 14px;
+  }
+  .cookie-banner-content {
+    gap: 10px;
+  }
+  .cookie-banner-actions {
+    width: 100%;
+    justify-content: flex-end;
   }
 }
 
@@ -1748,17 +1766,120 @@ body {
 .cases-disclaimer {
   margin-top: 28px;
   text-align: center;
-  font-size: 0.82rem;
-  color: var(--text-secondary);
+  font-size: 0.84rem;
+  color: #CBD5E1;
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 8px;
-  background: rgba(17, 23, 40, 0.65);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  border-radius: 8px;
-  padding: 10px 20px;
-  max-width: 540px;
+  background: rgba(17, 23, 40, 0.72);
+  border: 1px solid rgba(212, 175, 55, 0.25);
+  border-radius: 10px;
+  padding: 12px 22px;
+  max-width: 720px;
   margin-left: auto;
   margin-right: auto;
+}
+
+/* Metadatos verificables por caso (Sector, Región, Estándar) */
+.case-meta-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.case-meta-pill {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #CBD5E1;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 3px 9px;
+  border-radius: 6px;
+}
+
+/* Enlaces verificables de autoridad (LinkedIn & LISA News) */
+.authority-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.authority-link-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 9px;
+  background: rgba(0, 242, 254, 0.08);
+  border: 1px solid rgba(0, 242, 254, 0.3);
+  color: #E2E8F0;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.authority-link-pill:hover {
+  background: rgba(0, 242, 254, 0.18);
+  border-color: var(--accent-cyan);
+  color: #FFFFFF;
+  transform: translateY(-1px);
+}
+
+/* Bloque de Precio ($0), Entregable y Alcance Normativo junto al Formulario */
+.preassessment-scope-box {
+  background: rgba(16, 185, 129, 0.08);
+  border: 1px solid rgba(16, 185, 129, 0.35);
+  border-radius: 14px;
+  padding: 18px;
+  margin-bottom: 24px;
+}
+
+.scope-header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.scope-badge-free {
+  display: inline-block;
+  background: #10B981;
+  color: #06121F;
+  font-size: 0.76rem;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+}
+
+.scope-visado-tag {
+  font-size: 0.76rem;
+  color: #FCD34D;
+  font-weight: 600;
+}
+
+.scope-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+}
+
+.scope-list li {
+  font-size: 0.84rem;
+  color: #CBD5E1;
+  line-height: 1.5;
+}
+
+.scope-list li strong {
+  color: #FFFFFF;
 }
