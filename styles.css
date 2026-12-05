@@ -4,6 +4,7 @@
 =================================================================== */
 :root {
   --bg-main: #0A0D18;                    /* Azul noche profundo corporativo */
+  --bg-primary: #0A0D18;                 /* Alias fondo principal */
   --bg-surface: #111728;                 /* Superficies de tarjetas y header */
   --bg-surface-hover: #162036;           /* Hover de superficies */
   --border-color: rgba(255, 255, 255, 0.08); /* Vidrio templado sutil */
@@ -13,6 +14,7 @@
   /* Acentos Primarios: Oro Pulido & Prestigio */
   --accent-gold: #D4AF37;
   --accent-gold-light: #F59E0B;
+  --accent-gold-hover: #F59E0B;
   --accent-gold-glow: rgba(212, 175, 55, 0.25);
 
   /* Acentos Tecnológicos: Cian & Turquesa Brillante */
@@ -966,6 +968,13 @@ body {
   transition: var(--transition);
 }
 
+.channel-text {
+  color: #E2E8F0;
+  font-size: 0.94rem;
+  font-weight: 500;
+  display: block;
+}
+
 .channel-link:hover {
   color: var(--accent-gold);
 }
@@ -1447,10 +1456,10 @@ body {
 }
 
 .btn-cookie-reject {
-  background: transparent;
-  border: 1px solid var(--border-color);
-  color: var(--text-secondary);
-  padding: 8px 16px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  color: #E2E8F0;
+  padding: 9px 18px;
   border-radius: 8px;
   font-size: 0.86rem;
   font-weight: 600;
@@ -1459,25 +1468,31 @@ body {
 }
 
 .btn-cookie-reject:hover {
-  background: rgba(255, 255, 255, 0.05);
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(255, 255, 255, 0.45);
   color: #FFFFFF;
 }
 
 .btn-cookie-accept {
-  background: linear-gradient(135deg, var(--accent-gold) 0%, var(--accent-gold-hover) 100%);
-  color: #0A0D18;
-  border: none;
-  padding: 8px 18px;
+  background-color: #10B981;
+  background: #10B981;
+  color: #06121F;
+  border: 1px solid #34D399;
+  padding: 9px 20px;
   border-radius: 8px;
   font-size: 0.86rem;
-  font-weight: 700;
+  font-weight: 800;
   cursor: pointer;
+  box-shadow: 0 4px 14px rgba(16, 185, 129, 0.35);
   transition: var(--transition);
 }
 
 .btn-cookie-accept:hover {
+  background-color: #34D399;
+  background: #34D399;
+  color: #06121F;
   transform: translateY(-1px);
-  box-shadow: 0 4px 15px rgba(212, 175, 55, 0.4);
+  box-shadow: 0 6px 18px rgba(16, 185, 129, 0.5);
 }
 
 @media (max-width: 900px) {
@@ -1640,18 +1655,56 @@ body {
   margin: 0;
 }
 
-/* CTA Primario Dominante de Alto Impacto */
+/* CTA Primario Dominante de Alto Impacto (Alto Contraste Obligatorio) */
 .btn-hero-cta {
   font-size: 1.05rem;
   padding: 16px 36px;
   letter-spacing: 0.3px;
-  box-shadow: 0 6px 25px rgba(212, 175, 55, 0.35);
-  background: linear-gradient(135deg, var(--accent-gold) 0%, var(--accent-gold-hover) 100%);
+  background-color: #10B981;
+  background: #10B981;
+  color: #06121F;
+  border: 1px solid #34D399;
+  font-weight: 800;
+  box-shadow: 0 6px 25px rgba(16, 185, 129, 0.4);
 }
 
-.btn-hero-cta:hover {
+.btn-hero-cta:hover,
+.btn-hero-cta:focus-visible {
+  background-color: #34D399;
+  background: #34D399;
+  color: #06121F;
+  border-color: #6EE7B7;
   transform: translateY(-2px);
-  box-shadow: 0 10px 30px rgba(212, 175, 55, 0.5);
+  box-shadow: 0 10px 30px rgba(16, 185, 129, 0.55);
+  filter: none;
+}
+
+/* Banda de separación de enrutamiento ISO 14001:2026 vs Visado Financiamiento Verde */
+.iso-routing-banner {
+  margin-top: 28px;
+  background: linear-gradient(135deg, rgba(17, 23, 40, 0.92) 0%, rgba(10, 18, 34, 0.96) 100%);
+  border: 1px solid rgba(212, 175, 55, 0.38);
+  border-radius: 16px;
+  padding: 24px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.iso-routing-text h4 {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #FFFFFF;
+  margin-bottom: 4px;
+}
+
+.iso-routing-text p {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin: 0;
+  max-width: 660px;
 }
 
 /* Formulario SDR B2B - Fila Doble y Selects */
