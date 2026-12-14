@@ -556,6 +556,134 @@ body.cookie-banner-open {
 }
 
 /* ===================================================================
+   NUESTRA IDENTIDAD (MISIÓN, VISIÓN Y VALORES)
+=================================================================== */
+.identity-section {
+  background: linear-gradient(180deg, rgba(17, 23, 40, 0.35) 0%, var(--bg-primary) 100%);
+  position: relative;
+}
+
+.identity-mv-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+  margin-bottom: 42px;
+}
+
+.identity-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 20px;
+  padding: 36px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  transition: var(--transition);
+  backdrop-filter: blur(10px);
+}
+
+.identity-mission {
+  border-top: 3px solid var(--accent-cyan);
+}
+
+.identity-mission:hover {
+  border-color: var(--accent-cyan);
+  box-shadow: 0 14px 36px rgba(0, 242, 254, 0.14);
+  transform: translateY(-3px);
+}
+
+.identity-vision {
+  border-top: 3px solid var(--accent-gold);
+}
+
+.identity-vision:hover {
+  border-color: var(--accent-gold);
+  box-shadow: 0 14px 36px rgba(212, 175, 55, 0.14);
+  transform: translateY(-3px);
+}
+
+.identity-card-header {
+  display: flex;
+  align-items: center;
+}
+
+.identity-badge {
+  margin-bottom: 0;
+}
+
+.identity-text {
+  color: var(--text-secondary);
+  font-size: 0.96rem;
+  line-height: 1.72;
+}
+
+.identity-values-block {
+  margin-top: 8px;
+}
+
+.identity-values-heading {
+  text-align: center;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin-bottom: 24px;
+  letter-spacing: -0.2px;
+}
+
+.identity-values-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.value-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 18px;
+  padding: 28px 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: var(--transition);
+  backdrop-filter: blur(8px);
+}
+
+.value-card:hover {
+  background: var(--bg-surface-hover);
+  border-color: var(--border-highlight);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+}
+
+.value-number {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: var(--accent-gold);
+  background: rgba(212, 175, 55, 0.1);
+  border: 1px solid rgba(212, 175, 55, 0.28);
+  border-radius: 9999px;
+  padding: 3px 10px;
+  margin-bottom: 4px;
+}
+
+.value-card h4 {
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: #FFFFFF;
+  line-height: 1.35;
+}
+
+.value-card p {
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* ===================================================================
    CREDENCIALES Y AUTORIDAD (TATIANA LOVRIC)
 =================================================================== */
 .authority-wrapper {
@@ -872,12 +1000,18 @@ body.cookie-banner-open {
     padding: 30px 20px;
     border-bottom: 1px solid var(--border-color);
     transform: translateY(-150%);
+    visibility: hidden;
+    pointer-events: none;
+    opacity: 0;
     transition: var(--transition);
     gap: 16px;
   }
 
   .nav-menu.active {
     transform: translateY(0);
+    visibility: visible;
+    pointer-events: auto;
+    opacity: 1;
   }
 
   .nav-toggle {
@@ -886,6 +1020,21 @@ body.cookie-banner-open {
 
   .hero-buttons {
     flex-direction: column;
+  }
+
+  .identity-mv-grid,
+  .identity-values-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .identity-mv-grid {
+    margin-bottom: 32px;
+  }
+
+  .identity-card,
+  .value-card {
+    padding: 24px 20px;
   }
 
   .footer-bottom-flex {
@@ -1386,21 +1535,24 @@ body.cookie-banner-open {
 }
 
 /* ===================================================================
-   BANNER DE COOKIES (BARRA INFERIOR COMPACTA NO OBSTRUCTIVA)
+   BANNER DE COOKIES (ESQUINA COMPACTA NO OBSTRUCTIVA)
 =================================================================== */
 .cookie-banner {
   position: fixed;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  width: 100%;
+  bottom: 16px;
+  left: 16px;
+  right: auto;
+  width: calc(100% - 32px);
+  max-width: 380px;
   background: rgba(11, 16, 30, 0.97);
-  border-top: 1px solid rgba(0, 242, 254, 0.35);
-  box-shadow: 0 -8px 30px rgba(0, 0, 0, 0.55);
-  padding: 12px 24px;
+  border: 1px solid rgba(0, 242, 254, 0.35);
+  border-radius: 14px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.65);
+  padding: 14px 16px;
   z-index: 998;
   backdrop-filter: blur(14px);
   animation: slideUpFade 0.35s ease-out;
+  transition: transform 0.25s ease, opacity 0.25s ease;
 }
 
 @keyframes slideUpFade {
@@ -1415,32 +1567,28 @@ body.cookie-banner-open {
 }
 
 .cookie-banner-content {
-  max-width: 1200px;
-  margin: 0 auto;
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  flex-wrap: wrap;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 12px;
 }
 
 .cookie-banner-text {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 10px;
-  flex: 1;
-  min-width: 240px;
 }
 
 .cookie-icon {
-  font-size: 1.35rem;
-  line-height: 1;
+  font-size: 1.25rem;
+  line-height: 1.2;
+  flex-shrink: 0;
 }
 
 .cookie-banner-text p {
   color: var(--text-secondary);
-  font-size: 0.8rem;
-  line-height: 1.4;
+  font-size: 0.78rem;
+  line-height: 1.45;
   margin: 0;
 }
 
@@ -1457,8 +1605,15 @@ body.cookie-banner-open {
 .cookie-banner-actions {
   display: flex;
   align-items: center;
+  justify-content: flex-end;
   gap: 10px;
   flex-shrink: 0;
+}
+
+.cookie-banner.cookie-banner--compact-away {
+  transform: translateY(120%);
+  opacity: 0;
+  pointer-events: none;
 }
 
 .btn-cookie-reject {
@@ -1505,17 +1660,30 @@ body.cookie-banner-open {
   .contact-grid {
     grid-template-columns: 1fr;
   }
+  html {
+    scroll-padding-bottom: 190px;
+  }
   body.cookie-banner-open {
-    padding-bottom: 130px;
+    padding-bottom: 190px;
   }
   .cookie-banner {
     left: 0;
     right: 0;
     bottom: 0;
+    width: 100%;
+    max-width: 100%;
+    border-radius: 12px 12px 0 0;
+    border-left: none;
+    border-right: none;
+    border-bottom: none;
     padding: 10px 14px;
   }
   .cookie-banner-content {
-    gap: 10px;
+    gap: 8px;
+  }
+  .cookie-banner-text p {
+    font-size: 0.74rem;
+    line-height: 1.35;
   }
   .cookie-banner-actions {
     width: 100%;
@@ -1779,6 +1947,47 @@ body.cookie-banner-open {
   max-width: 720px;
   margin-left: auto;
   margin-right: auto;
+}
+
+/* Bloque de respaldo verificable junto a los casos NDA */
+.cases-authority-proof {
+  max-width: 860px;
+  margin: 18px auto 0;
+  padding: 18px 22px;
+  border-radius: 14px;
+  background: rgba(17, 23, 40, 0.85);
+  border: 1px solid rgba(0, 242, 254, 0.25);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+}
+
+.cases-proof-header strong {
+  display: block;
+  font-size: 0.94rem;
+  color: #FFFFFF;
+  margin-bottom: 4px;
+}
+
+.cases-proof-header p {
+  font-size: 0.84rem;
+  color: #CBD5E1;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.cases-proof-header p strong {
+  display: inline;
+  font-size: inherit;
+  color: var(--accent-gold);
+  margin: 0;
+}
+
+.authority-links--compact {
+  margin-top: 2px;
+  justify-content: center;
 }
 
 /* Metadatos verificables por caso (Sector, Región, Estándar) */

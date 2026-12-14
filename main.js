@@ -22,20 +22,22 @@ const translations = {
     sec_cases_desc: "Intervenciones estratégicas directas con impacto verificable en mitigación de sanciones, licencias operativas y blindaje legal.",
     case1_badge: "Sector Minero / Industrial",
     case1_title: "Adecuación Preventiva a ISO 14001:2026",
-    case1_meta: '<span class="case-meta-pill">📍 Venezuela (Guayana)</span><span class="case-meta-pill">📘 ISO 14001:2026</span>',
+    case1_meta: '<span class="case-meta-pill">📍 Venezuela (Guayana)</span><span class="case-meta-pill">📘 ISO 14001:2026</span><span class="case-meta-pill">⏱️ Plazo: 8 semanas</span>',
     case1_problem: "Riesgo inminente de paralización operativa y sanciones por desactualización de matrices de cumplimiento ambiental e hídrico.",
     case1_action: "Auditoría de brechas normativas, planificación y gestión de cambios (Cláusula 6.3) e integración de riesgos climáticos y biodiversidad (Cláusulas 4.1, 4.2 y 6.1.4).",
     case1_result: "<strong>Cero multas impuestas</strong>, 100% de conformidad en la auditoría externa y continuidad operativa sin interrupciones.",
-    cases_disclaimer: "🔒 Intervenciones reales de consultoría anonimizadas bajo Acuerdos de Confidencialidad (NDA) corporativos, detallando sector, jurisdicción y estándar normativo aplicado.",
+    cases_disclaimer: "🔒 Intervenciones reales de consultoría anonimizadas bajo Acuerdos de Confidencialidad (NDA) corporativos, detallando sector, jurisdicción, estándar normativo y plazo.",
+    cases_proof_title: "Respaldo Ejecutivo y Trayectoria Verificable",
+    cases_proof_desc: "Dirección técnica de Tatiana Lovric: trayectoria previa como CEO y Gerente General en <strong>Cocotero la Mulata C.A.</strong> y <strong>Granzonera Mulata C.A.</strong> (+18 años en minería y sector forestal).",
     case2_badge: "Sector Forestal / Manufactura",
     case2_title: "Subsanación de Expedientes de Exportación",
-    case2_meta: '<span class="case-meta-pill">📍 Latinoamérica → UE</span><span class="case-meta-pill">📘 Debida Diligencia UE / VSME</span>',
+    case2_meta: '<span class="case-meta-pill">📍 Latinoamérica → UE</span><span class="case-meta-pill">📘 Debida Diligencia UE / VSME</span><span class="case-meta-pill">⏱️ Plazo: 15 días hábiles</span>',
     case2_problem: "Retención aduanera de cargamentos internacionales por observaciones en expedientes de debida diligencia de sostenibilidad.",
     case2_action: "Pre-evaluación técnica acelerada, estructuración del dossier probatorio y representación jurídica regulatoria ante la autoridad.",
     case2_result: "<strong>Desbloqueo de cargamentos en 15 días hábiles</strong> y habilitación permanente para exportación transfronteriza.",
     case3_badge: "Gobernanza Corporativa",
     case3_title: "Blindaje Contractual bajo Estándar CCMP",
-    case3_meta: '<span class="case-meta-pill">📍 Región Andina & Caribe</span><span class="case-meta-pill">📘 Estándar CCMP</span>',
+    case3_meta: '<span class="case-meta-pill">📍 Región Andina & Caribe</span><span class="case-meta-pill">📘 Estándar CCMP</span><span class="case-meta-pill">⏱️ Plazo: 6 semanas</span>',
     case3_problem: "Exposición a litigios transfronterizos multimillonarios por cláusulas ambiguas en suministros industriales transfronterizos.",
     case3_action: "Reestructuración de contratos estratégicos, reasignación de riesgos ambientales y protocolos de resolución de disputas.",
     case3_result: "<strong>Eliminación del 85% de pasivos contingentes</strong> y protección patrimonial comercial efectiva.",
@@ -49,7 +51,7 @@ const translations = {
     sec_solutions_desc: "Herramientas digitales especializadas en pre-evaluación de financiamiento verde (SPO) y reporte ESG. Para auditorías y transición ISO 14001:2026, utilice nuestro formulario consultivo.",
     vverde_badge: "Financiamiento Verde y Dossier ESG (SPO)",
     vverde_title: "Visado de Impacto Verde",
-    vverde_desc: "Pre-evaluación técnica para financiamiento verde y estructuración de dossier ESG (SPO) alineada a banca comercial y multilateral.",
+    vverde_desc: "Dossier técnico-legal ($199 USD) con evidencia trazable para acelerar evaluaciones ante bancos (Green Loans / SPO) y compradores internacionales, alineado a ISO 14001:2026, EFRAG VSME y NIIF S1/S2.",
     vverde_feat1: "✔ Evaluación territorial SARAS y elegibilidad para créditos verdes.",
     vverde_feat2: "✔ Mapeo de presupuesto CAPEX/OPEX bajo Taxonomía Verde.",
     vverde_feat3: "✔ Preparación de dossier ESG listo para Segundas Opiniones (SPO).",
@@ -74,6 +76,21 @@ const translations = {
     pra_card2_desc: "Mitigación de riesgos sancionatorios, protocolos éticos, debida diligencia de contrapartes y blindaje transfronterizo.",
     pra_card3_title: "Gestión Contractual y Comercio Global",
     pra_card3_desc: "Negociación y administración de contratos bajo estándar CCMP, optimización logística internacional y gobernanza societaria.",
+    sec_identity_tag: "Identidad Corporativa",
+    sec_identity_title: "Nuestra Identidad / Quiénes Somos",
+    identity_mission_label: "Misión",
+    identity_mission_text: "Traducir las obligaciones ambientales, legales y ESG en decisiones operativas claras, sin jerga y con planes medibles. Acompañamos a empresas de sectores regulados en Latinoamérica mediante diagnósticos, auditorías y criterio jurídico-técnico para convertir la normativa en control real de riesgos, eficiencia operativa y respaldo documental verificable.",
+    identity_vision_label: "Visión",
+    identity_vision_text: "Consolidarnos como la firma de referencia en Latinoamérica para pymes y organizaciones que buscan ir más allá del papeleo, demostrando control real sobre sus impactos, cadena de suministro y gobernanza para fortalecer su permanencia, competitividad y acceso a mercados e inversionistas exigentes.",
+    identity_values_title: "Valores",
+    val1_title: "Claridad sin jerga",
+    val1_desc: "Traducimos las normas ambientales, legales y ESG en decisiones prácticas y comprensibles, para que la dirección de cada empresa sepa exactamente qué hacer primero.",
+    val2_title: "Rigor ético y transparencia",
+    val2_desc: "Trabajamos con evidencia verificable y criterios técnicos claros: distinguimos siempre entre diagnóstico preliminar, auditoría y certificación independiente, sin prometer resultados que dependen de terceros.",
+    val3_title: "Control real, más allá del papeleo",
+    val3_desc: "No nos conformamos con documentos archivados; impulsamos registros vivos y gestión operativa sobre impactos, cadena de suministro y riesgos para respaldar la continuidad del negocio.",
+    val4_title: "Cercanía con criterio técnico",
+    val4_desc: "Acompañamos a gerentes y equipos con trato humano y directo, adaptando las soluciones a la realidad operativa de pymes y sectores regulados en Latinoamérica.",
     sec_cred_tag: "Experiencia en Sectores Regulados",
     sec_cred_title: "Dirección Especializada y Autoridad Técnica",
     sec_cred_desc: "Tatiana Lovric dirige intervenciones en minería, sector forestal e industria pesada, combinando experiencia previa como CEO y Gerente General en operaciones forestales y mineras, derecho corporativo, auditorías ISO 14001:2026 y gestión contractual CCMP con más de 18 años de trayectoria ejecutiva y 100% de conformidad en auditorías.",
@@ -109,8 +126,9 @@ const translations = {
     contact_info_title: "Terranova Global Solutions",
     contact_info_lead: "Liderazgo legal, ambiental y técnico para empresas en sectores regulados.",
     scope_badge_free: "Pre-evaluación Gratuita ($0 USD)",
-    scope_visado_tag: "Visado Bancario ESG aparte: $199 USD",
-    scope_deliverable: "✔ <strong>Entregable (5–10 min):</strong> Diagnóstico preliminar con mapa de madurez por dimensión, detección de las <strong>3 brechas críticas</strong> (ISO 14001:2026 / matriz legal / ESG) y hoja de ruta inicial.",
+    scope_visado_tag: "Geo-Visado ESG: $199 USD",
+    scope_deliverable: "✔ <strong>Pre-evaluación Gratuita ($0 USD):</strong> Diagnóstico rápido interno (5–10 min) para detectar tus <strong>3 brechas críticas</strong> (ISO 14001:2026 / matriz legal / ESG) y hoja de ruta inicial.",
+    scope_visado_detail: "🏛️ <strong>Geo-Visado ESG ($199 USD):</strong> Dossier técnico-legal estructurado con evidencia trazable para acelerar evaluaciones ante <strong>bancos (Green Loans / SPO)</strong> y <strong>compradores corporativos internacionales</strong> (ISO 14001:2026, EFRAG VSME y NIIF S1/S2).",
     scope_legal_exclusion: "⚖️ <strong>Alcance Normativo:</strong> Diagnóstico orientativo autodeclarado; no sustituye una auditoría ni certificación emitida por organismo acreditado bajo <strong>ISO/IEC 17029</strong>.",
     contact_label_email: "Correo Electrónico Oficial:",
     contact_label_exec: "Línea Ejecutiva Internacional:",
@@ -187,20 +205,22 @@ const translations = {
     sec_cases_desc: "Strategic interventions delivering verifiable results in penalty avoidance, operational permits, and cross-border legal shielding.",
     case1_badge: "Mining & Heavy Industry",
     case1_title: "Preventive Transition to ISO 14001:2026",
-    case1_meta: '<span class="case-meta-pill">📍 Venezuela (Guayana)</span><span class="case-meta-pill">📘 ISO 14001:2026</span>',
+    case1_meta: '<span class="case-meta-pill">📍 Venezuela (Guayana)</span><span class="case-meta-pill">📘 ISO 14001:2026</span><span class="case-meta-pill">⏱️ Timeline: 8 weeks</span>',
     case1_problem: "Imminent threat of operational shutdown and fines due to outdated environmental and water compliance matrices.",
     case1_action: "Regulatory gap audit, planning and management of changes (Clause 6.3), and integration of climate and biodiversity risks (Clauses 4.1, 4.2 & 6.1.4).",
     case1_result: "<strong>Zero fines imposed</strong>, 100% audit conformity, and uninterrupted industrial operations.",
-    cases_disclaimer: "🔒 Real consulting engagements anonymised under corporate Non-Disclosure Agreements (NDAs), specifying sector, region, and regulatory standard applied.",
+    cases_disclaimer: "🔒 Real consulting engagements anonymised under corporate Non-Disclosure Agreements (NDAs), specifying sector, region, regulatory standard, and delivery timeline.",
+    cases_proof_title: "Verifiable Executive Track Record & Authority",
+    cases_proof_desc: "Technical leadership by Tatiana Lovric: prior executive experience as CEO and General Manager at <strong>Cocotero la Mulata C.A.</strong> and <strong>Granzonera Mulata C.A.</strong> (+18 years in forestry and mining operations).",
     case2_badge: "Forestry & Manufacturing",
     case2_title: "Export Dossier Remediation",
-    case2_meta: '<span class="case-meta-pill">📍 Latin America → EU</span><span class="case-meta-pill">📘 EU Due Diligence / VSME</span>',
+    case2_meta: '<span class="case-meta-pill">📍 Latin America → EU</span><span class="case-meta-pill">📘 EU Due Diligence / VSME</span><span class="case-meta-pill">⏱️ Timeline: 15 business days</span>',
     case2_problem: "Customs cargo impoundment due to non-conformities in sustainability due diligence records.",
     case2_action: "Expedited technical pre-assessment, structuring of evidentiary dossiers, and legal defense before regulatory bodies.",
     case2_result: "<strong>Cargo released within 15 business days</strong> and permanent international trade clearance secured.",
     case3_badge: "Corporate Governance",
     case3_title: "Contract Shielding under CCMP Standards",
-    case3_meta: '<span class="case-meta-pill">📍 Andean Region & Caribbean</span><span class="case-meta-pill">📘 CCMP Standard</span>',
+    case3_meta: '<span class="case-meta-pill">📍 Andean Region & Caribbean</span><span class="case-meta-pill">📘 CCMP Standard</span><span class="case-meta-pill">⏱️ Timeline: 6 weeks</span>',
     case3_problem: "Exposure to multi-million dollar dispute claims resulting from ambiguous terms in cross-border supply contracts.",
     case3_action: "Restructuring of strategic contracts, environmental risk reallocation, and formal dispute governance protocols.",
     case3_result: "<strong>85% reduction in contingent liability exposure</strong> and robust asset protection across jurisdictions.",
@@ -214,7 +234,7 @@ const translations = {
     sec_solutions_desc: "Digital tools specialized in green financing pre-assessment (SPO) and ESG reporting. For ISO 14001:2026 audits and transition, use our advisory qualification form.",
     vverde_badge: "Green Financing & ESG Dossier (SPO)",
     vverde_title: "Green Impact Visa",
-    vverde_desc: "Technical pre-assessment for green financing and ESG dossier (SPO) structuring aligned with commercial and multilateral banking.",
+    vverde_desc: "Structured technical-legal dossier ($199 USD) with traceable evidence to accelerate evaluations with banks (Green Loans / SPO) and international corporate buyers, aligned with ISO 14001:2026, EFRAG VSME, and IFRS S1/S2.",
     vverde_feat1: "✔ SARAS territorial assessment and green loan eligibility.",
     vverde_feat2: "✔ CAPEX/OPEX budget mapping under Green Taxonomy.",
     vverde_feat3: "✔ ESG dossier preparation ready for Second-Party Opinions (SPO).",
@@ -239,6 +259,21 @@ const translations = {
     pra_card2_desc: "Mitigation of sanction exposure, anti-corruption ethics protocols, counterparty due diligence, and cross-border regulatory shielding.",
     pra_card3_title: "Contract Management & Global Trade",
     pra_card3_desc: "High-stakes contract negotiation and administration under CCMP standards, international logistics optimization, and corporate governance.",
+    sec_identity_tag: "Corporate Identity",
+    sec_identity_title: "Our Identity / About Us",
+    identity_mission_label: "Mission",
+    identity_mission_text: "To translate environmental, legal, and ESG obligations into clear operational decisions—free of jargon and backed by measurable plans. We support companies in regulated sectors across Latin America through diagnostics, audits, and legal-technical expertise to turn compliance into real risk control, operational efficiency, and verifiable documentation.",
+    identity_vision_label: "Vision",
+    identity_vision_text: "To become the benchmark advisory firm in Latin America for SMEs and organizations looking to go beyond paperwork—demonstrating real control over their impacts, supply chain, and governance to strengthen business continuity, competitiveness, and access to demanding markets and investors.",
+    identity_values_title: "Values",
+    val1_title: "Jargon-free clarity",
+    val1_desc: "We translate environmental, legal, and ESG rules into practical, understandable decisions so company leaders know exactly what to do first.",
+    val2_title: "Ethical rigor and transparency",
+    val2_desc: "We work with verifiable evidence and clear technical criteria—always distinguishing between preliminary diagnosis, audit, and independent certification, without promising outcomes that depend on third parties.",
+    val3_title: "Real control beyond paperwork",
+    val3_desc: "We go beyond filed paperwork—driving active records and operational control over impacts, supply chains, and risks to support business continuity.",
+    val4_title: "Approachable technical expertise",
+    val4_desc: "We support executives and teams with a direct, human approach, tailoring solutions to the operational reality of SMEs and regulated sectors across Latin America.",
     sec_cred_tag: "Regulated Sector Experience",
     sec_cred_title: "Specialized Leadership & Technical Authority",
     sec_cred_desc: "Tatiana Lovric leads critical interventions across mining, forestry, and heavy industry, combining prior CEO and General Manager experience in forestry and mining operations with corporate law, ISO 14001:2026 audits, and CCMP contract management across +18 years and 100% audit conformity.",
@@ -274,8 +309,9 @@ const translations = {
     contact_info_title: "Terranova Global Solutions",
     contact_info_lead: "Legal, environmental, and technical leadership for companies in regulated sectors.",
     scope_badge_free: "Free Pre-Assessment ($0 USD)",
-    scope_visado_tag: "Separate Banking ESG Visa: $199 USD",
-    scope_deliverable: "✔ <strong>Deliverable (5–10 min):</strong> Preliminary diagnostic with maturity map by dimension, identification of your <strong>3 critical gaps</strong> (ISO 14001:2026 / legal matrix / ESG), and initial roadmap.",
+    scope_visado_tag: "ESG Geo-Visa: $199 USD",
+    scope_deliverable: "✔ <strong>Free Pre-Assessment ($0 USD):</strong> Rapid 5–10 min internal diagnostic identifying your <strong>3 critical compliance gaps</strong> (ISO 14001:2026 / legal matrix / ESG) and initial roadmap.",
+    scope_visado_detail: "🏛️ <strong>ESG Geo-Visa ($199 USD):</strong> Structured technical-legal dossier with traceable evidence to accelerate reviews by <strong>banks (Green Loans / SPO)</strong> and <strong>international corporate buyers</strong> (ISO 14001:2026, EFRAG VSME & IFRS S1/S2).",
     scope_legal_exclusion: "⚖️ <strong>Legal Exclusion:</strong> Preliminary self-declared guidance diagnostic; does not replace an audit or certification issued by an accredited conformity assessment body under <strong>ISO/IEC 17029</strong>.",
     contact_label_email: "Official Corporate Email:",
     contact_label_exec: "International Executive Line:",
@@ -406,6 +442,23 @@ function initCookieBanner() {
       localStorage.setItem('terranova_cookie_consent', 'rejected');
       banner.style.display = 'none';
       document.body.classList.remove('cookie-banner-open');
+    });
+  }
+
+  // En móvil, evitar que el banner tape los checkboxes o el botón mientras el usuario completa el formulario
+  const contactForm = document.getElementById('contact-form');
+  if (contactForm) {
+    contactForm.addEventListener('focusin', () => {
+      if (window.matchMedia('(max-width: 900px)').matches) {
+        banner.classList.add('cookie-banner--compact-away');
+      }
+    });
+    contactForm.addEventListener('focusout', () => {
+      setTimeout(() => {
+        if (!contactForm.contains(document.activeElement)) {
+          banner.classList.remove('cookie-banner--compact-away');
+        }
+      }, 150);
     });
   }
 }
@@ -599,10 +652,22 @@ function initContactForm() {
 // INICIALIZACIÓN AL CARGAR LA PÁGINA
 // ===================================================================
 document.addEventListener('DOMContentLoaded', () => {
-  // Detectar idioma guardado previamente o tomar el idioma del navegador
+  // Idioma por defecto estricto en español ('es'); solo cambia a inglés por clic explícito o ruta/parámetro
+  const urlParams = new URLSearchParams(window.location.search);
+  const paramLang = urlParams.get('lang');
+  const pathIsEn = window.location.pathname === '/en' || window.location.pathname.startsWith('/en/');
   const savedLang = localStorage.getItem('preferred_lang');
-  const browserLang = (navigator.language && navigator.language.startsWith('en')) ? 'en' : 'es';
-  setLanguage(savedLang || browserLang);
+  let initialLang = 'es';
+
+  if (paramLang === 'en' || paramLang === 'es') {
+    initialLang = paramLang;
+  } else if (pathIsEn) {
+    initialLang = 'en';
+  } else if (savedLang === 'en' || savedLang === 'es') {
+    initialLang = savedLang;
+  }
+
+  setLanguage(initialLang);
 
   // Inicializar Banner de Cookies
   initCookieBanner();
