@@ -444,23 +444,6 @@ function initCookieBanner() {
       document.body.classList.remove('cookie-banner-open');
     });
   }
-
-  // En móvil, evitar que el banner tape los checkboxes o el botón mientras el usuario completa el formulario
-  const contactForm = document.getElementById('contact-form');
-  if (contactForm) {
-    contactForm.addEventListener('focusin', () => {
-      if (window.matchMedia('(max-width: 900px)').matches) {
-        banner.classList.add('cookie-banner--compact-away');
-      }
-    });
-    contactForm.addEventListener('focusout', () => {
-      setTimeout(() => {
-        if (!contactForm.contains(document.activeElement)) {
-          banner.classList.remove('cookie-banner--compact-away');
-        }
-      }, 150);
-    });
-  }
 }
 
 // ===================================================================
